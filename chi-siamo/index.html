@@ -953,6 +953,81 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	}
 }
 
+
+/* ===== Cookie banner (Complianz) e pagine policy ===== */
+.cmplz-cookiebanner, .cmplz-cookiebanner .cmplz-message {
+	font-family: var(--wp--preset--font-family--mona-sans);
+}
+
+.cmplz-cookiebanner .cmplz-title {
+	font-family: var(--wp--preset--font-family--gloock);
+	font-weight: 400;
+}
+
+.cmplz-cookiebanner .cmplz-btn {
+	font-family: var(--wp--preset--font-family--manrope);
+	font-weight: 800;
+	border-width: 2px !important;
+}
+
+.cmplz-cookiebanner .cmplz-links ul, .cmplz-cookiebanner .cmplz-documents {
+	list-style: none !important;
+	padding-left: 0 !important;
+}
+
+.cmplz-cookiebanner .cmplz-links li::marker {
+	content: none;
+}
+
+.cmplz-cookiebanner .cmplz-links li:empty, .cmplz-cookiebanner .cmplz-links li:has(> .cmplz-hidden) {
+	display: none !important;
+}
+
+.cmplz-blocked-content-notice {
+	font-family: var(--wp--preset--font-family--manrope) !important;
+	background: #2d2925 !important;
+	color: #fbfaf7 !important;
+	border-radius: 0 !important;
+}
+
+/* testo solo per screen reader (Complianz lo usa nella Cookie Policy) */
+.screen-reader-text {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+.t-policy h3 {
+	font-family: var(--wp--preset--font-family--gloock);
+	font-weight: 400;
+	font-size: 24px;
+	margin-top: 40px;
+}
+
+.t-policy p {
+	line-height: 1.6;
+}
+
+@media (max-width: 781px) {
+	.cmplz-document .cmplz-service-header > div {
+		display: flex !important;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 4px 12px;
+	}
+
+	.t-policy h3 {
+		font-size: 20px;
+		margin-top: 32px;
+	}
+}
+
 :root :where(.wp-block-button .wp-block-button__link){border-radius: 10px;border-color: var(--wp--preset--color--contrast);border-width: 1px;border-style: solid;font-family: var(--wp--preset--font-family--manrope);font-size: var(--wp--preset--font-size--small);font-weight: 600;letter-spacing: 0rem;padding-top: var(--wp--preset--spacing--30);padding-right: var(--wp--preset--spacing--40);padding-bottom: var(--wp--preset--spacing--30);padding-left: var(--wp--preset--spacing--40);}
 :root :where(.wp-block-button .wp-block-button__link:focus){border-width: 1px;border-style: dotted;}
 :root :where(.wp-block-buttons-is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.wp-block-buttons-is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-flow) > *{margin-block-start: var(--wp--preset--spacing--30);margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > *{margin-block-start: var(--wp--preset--spacing--30);margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-flex){gap: var(--wp--preset--spacing--30);}:root :where(.wp-block-buttons-is-layout-grid){gap: var(--wp--preset--spacing--30);}
@@ -971,12 +1046,26 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 .skip-link.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute!important;width:1px;word-wrap:normal!important;word-break:normal!important}.skip-link.screen-reader-text:focus{background-color:#eee;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}
 /*# sourceURL=/wp-includes/css/wp-block-template-skip-link.min.css */
 </style>
+<link rel='stylesheet' id='cmplz-general-css' href='../wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css' media='all' />
 <style id="ipsum-style-inline-css">
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}body{text-rendering:geometricprecision;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-wrap:break-word}blockquote,caption,figcaption,h1,h2,h3,h4,h5,h6,p{text-wrap:pretty}a,ins,span[style*=text-decoration],u{text-decoration-thickness:1px!important;text-decoration-style:dotted!important;text-underline-offset:0.1em}:where(.wp-site-blocks :focus-visible:not(.wp-element-button,.wp-block-button__link)){outline:2px dotted currentcolor;outline-offset:2px}:target{scroll-margin-block-start:var(--wp--preset--spacing--50)}#comments{scroll-margin-block-start:var(--wp--preset--spacing--70)}.more-link{display:block}:where(pre){overflow-x:auto}footer.wp-block-template-part,header.wp-block-template-part{margin-block-start:0}.wp-block-table table,.wp-block-table td,.wp-block-table th{border-color:var(--wp--preset--color--accent-6)}.wp-block-table thead{background-color:var(--wp--preset--color--accent-5);border-bottom-width:1px!important;border-bottom-color:var(--wp--preset--color--accent-6)}.wp-block-table thead th{text-align:start;font-family:var(--wp--preset--font-family--manrope);font-size:var(--wp--preset--font-size--small);font-style:normal;font-weight:700}.wp-block-table.is-style-stripes tbody tr:nth-child(odd){background-color:var(--wp--preset--color--accent-5)}.wp-block-table.is-style-stripes{border-bottom-color:var(--wp--preset--color--accent-5)}.wp-block-group.is-style-dotted-rule{border-inline-start:1px dotted currentcolor}.author-card:not(:has(.wp-block-post-author-name)){display:none}.comments-meta:not(:has(.wp-block-post-comments-link)){display:none}.wp-block-comment-author-name{overflow-wrap:anywhere}header.wp-block-template-part:has(> .is-position-sticky){position:sticky;inset-block-start:0;z-index:10}.admin-bar header.wp-block-template-part:has(> .is-position-sticky){inset-block-start:var(--wp-admin--admin-bar--height,32px)}@media (max-width:600px){.admin-bar header.wp-block-template-part:has(> .is-position-sticky){inset-block-start:0}}html:has(header.wp-block-template-part > .is-position-sticky){scroll-padding-block-start:calc(var(--wp-admin--admin-bar--height,0px) + 10rem)}header.wp-block-template-part:has(> .is-position-sticky):has(.wp-block-navigation__responsive-container.is-menu-open){z-index:100000}.wp-site-blocks{display:flex;flex-direction:column;min-height:100vh;min-height:calc(100svh - var(--wp-admin--admin-bar--height,0px))}.wp-site-blocks>main{flex-grow:1}@media (prefers-reduced-motion:no-preference){.single::before{content:"";position:fixed;inset-block-start:0;inset-inline-start:0;block-size:3px;inline-size:100%;background-color:var(--wp--preset--color--accent-1);z-index:99;pointer-events:none;transform-origin:left;animation:ipsum-arrival .9s ease-out forwards}.rtl.single::before{transform-origin:right}.admin-bar.single::before{inset-block-start:var(--wp-admin--admin-bar--height,32px)}@keyframes ipsum-arrival{0%{transform:scaleX(0);opacity:1}60%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}}
 /*# sourceURL=../wp-content/themes/ipsum/style.min.css */
 </style>
+<link rel='stylesheet' id='cmplz-banner-1-optin-css' href='../wp-content/uploads/complianz/css/banner-1-optin.css' media='all' />
 <link rel="canonical" href="./" />
-<style class="wp-fonts-local">
+<style>.cmplz-hidden {
+					display: none !important;
+				}
+
+				/* Sizes the close icon before the banner stylesheet arrives. The
+					same rule is in the generated sheet, and the template carries
+					width/height attributes — but templates/cookiebanner.php is
+					theme-overridable, so a copied template only gets it here. */
+				.cmplz-cookiebanner .cmplz-close svg {
+					width: 20px;
+					height: 20px;
+				}</style>
+				<style class="wp-fonts-local">
 @font-face{font-family:Manrope;font-style:normal;font-weight:200 800;font-display:fallback;src:url('../wp-content/themes/ipsum/assets/fonts/manrope/manrope-var-normal.woff2') format('woff2');}
 @font-face{font-family:Inter;font-style:normal;font-weight:100 800;font-display:fallback;src:url('../wp-content/themes/ipsum/assets/fonts/inter/inter-var-normal.woff2') format('woff2');}
 @font-face{font-family:Inter;font-style:italic;font-weight:100 800;font-display:fallback;src:url('../wp-content/themes/ipsum/assets/fonts/inter/inter-var-italic.woff2') format('woff2');}
@@ -990,16 +1079,16 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 @font-face{font-family:"JetBrains Mono";font-style:italic;font-weight:100 800;font-display:fallback;src:url('../wp-content/themes/ipsum/assets/fonts/jetbrains-mono/jetbrains-mono-var-italic.woff2') format('woff2');}
 @font-face{font-family:"Archivo Condensed";font-style:normal;font-weight:100 900;font-display:fallback;src:url('../wp-content/themes/ipsum/assets/fonts/archivo-condensed/archivo-condensed-var-normal.woff2') format('woff2');}
 @font-face{font-family:"Archivo Condensed";font-style:italic;font-weight:100 900;font-display:fallback;src:url('../wp-content/themes/ipsum/assets/fonts/archivo-condensed/archivo-condensed-var-italic.woff2') format('woff2');}
-@font-face{font-family:Gloock;font-style:normal;font-weight:400;font-display:fallback;src:url('https://fonts.gstatic.com/s/gloock/v8/Iurb6YFw84WUY4N5jw.ttf') format('truetype');}
-@font-face{font-family:"Mona Sans";font-style:normal;font-weight:300;font-display:fallback;src:url('https://fonts.gstatic.com/s/monasans/v4/o-0mIpQmx24alC5A4PNB6Ryti20_6n1iPHjcz6L1SoM-jCpoiyCjA99d.ttf') format('truetype');}
-@font-face{font-family:"Mona Sans";font-style:normal;font-weight:400;font-display:fallback;src:url('https://fonts.gstatic.com/s/monasans/v4/o-0mIpQmx24alC5A4PNB6Ryti20_6n1iPHjcz6L1SoM-jCpoiyD9A99d.ttf') format('truetype');}
-@font-face{font-family:"Mona Sans";font-style:normal;font-weight:700;font-display:fallback;src:url('https://fonts.gstatic.com/s/monasans/v4/o-0mIpQmx24alC5A4PNB6Ryti20_6n1iPHjcz6L1SoM-jCpoiyAaBN9d.ttf') format('truetype');}
-@font-face{font-family:Manrope;font-style:normal;font-weight:500;font-display:fallback;src:url('https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFO_F.ttf') format('truetype');}
-@font-face{font-family:Manrope;font-style:normal;font-weight:800;font-display:fallback;src:url('https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E-_F.ttf') format('truetype');}
+@font-face{font-family:Gloock;font-style:normal;font-weight:400;font-display:fallback;src:url('../wp-content/uploads/fonts/gloock-400.ttf') format('truetype');}
+@font-face{font-family:"Mona Sans";font-style:normal;font-weight:300;font-display:fallback;src:url('../wp-content/uploads/fonts/monasans-300.ttf') format('truetype');}
+@font-face{font-family:"Mona Sans";font-style:normal;font-weight:400;font-display:fallback;src:url('../wp-content/uploads/fonts/monasans-400.ttf') format('truetype');}
+@font-face{font-family:"Mona Sans";font-style:normal;font-weight:700;font-display:fallback;src:url('../wp-content/uploads/fonts/monasans-700.ttf') format('truetype');}
+@font-face{font-family:Manrope;font-style:normal;font-weight:500;font-display:fallback;src:url('../wp-content/uploads/fonts/manrope-500.ttf') format('truetype');}
+@font-face{font-family:Manrope;font-style:normal;font-weight:800;font-display:fallback;src:url('../wp-content/uploads/fonts/manrope-800.ttf') format('truetype');}
 </style>
 </head>
 
-<body class="wp-singular page-template page-template-page-no-title page page-id-46 wp-embed-responsive wp-theme-ipsum">
+<body data-cmplz=1 class="wp-singular page-template page-template-page-no-title page page-id-46 wp-embed-responsive wp-theme-ipsum">
 
 <a class="skip-link screen-reader-text" id="wp-skip-link" href="#wp--skip-link--target">Vai al contenuto</a><div class="wp-site-blocks"><header class="wp-block-template-part">
 <div class="wp-block-group alignfull target-header has-background is-content-justification-space-between is-nowrap is-layout-flex wp-container-core-group-is-layout-7aaba01a wp-block-group-is-layout-flex" style="background-color:#c5ad95;margin-top:0;margin-bottom:0;padding-top:40px;padding-right:40px;padding-bottom:40px;padding-left:61px">
@@ -1154,7 +1243,7 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 
 
 
-<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;font-size:14px;line-height:normal">© 2026 Target Prato – Tutti i diritti riservati</p>
+<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;font-size:14px;line-height:normal">© 2026 Target Prato – Tutti i diritti riservati · <a href="../privacy-policy/">Privacy Policy</a> · <a href="../cookie-policy-ue/">Cookie Policy</a></p>
 </div>
 
 </footer>
@@ -1162,6 +1251,167 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/ipsum/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
+
+<!-- Consent Management powered by Complianz | GDPR/CCPA Cookie Consent https://wordpress.org/plugins/complianz-gdpr -->
+<div id="cmplz-cookiebanner-container"><div id="cmplz-cookiebanner-1-optin" class="cmplz-cookiebanner cmplz-hidden banner-1 banner-a optin cmplz-bottom cmplz-categories-type-view-preferences" aria-modal="true" data-nosnippet="true" role="dialog" aria-live="polite" aria-labelledby="cmplz-header-1-optin" aria-describedby="cmplz-message-1-optin">
+	<div class="cmplz-header">
+		<div class="cmplz-logo"></div>
+		<div class="cmplz-title" id="cmplz-header-1-optin">Gestisci Consenso</div>
+		<div class="cmplz-close" tabindex="0" role="button" aria-label="Chiudi la finestra di dialogo">
+			<svg aria-hidden="true" focusable="false" data-prefix="fas" data-icon="times" class="svg-inline--fa fa-times fa-w-11" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512" width="20" height="20"><path fill="currentColor" d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg>
+		</div>
+	</div>
+
+	<div class="cmplz-divider cmplz-divider-header"></div>
+	<div class="cmplz-body">
+		<div class="cmplz-message" id="cmplz-message-1-optin">Per fornire le migliori esperienze, utilizziamo tecnologie come i cookie per memorizzare e/o accedere alle informazioni del dispositivo. Il consenso a queste tecnologie ci permetterà di elaborare dati come il comportamento di navigazione o ID unici su questo sito. Non acconsentire o ritirare il consenso può influire negativamente su alcune caratteristiche e funzioni.</div>
+		<!-- categories start -->
+		<div class="cmplz-categories">
+			<div class="cmplz-category cmplz-functional">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-functional-1-optin">Funzionale</span>
+					<span class='cmplz-always-active'>
+						<span class="cmplz-banner-checkbox">
+							<input type="checkbox"
+									id="cmplz-functional-optin"
+									data-category="cmplz_functional"
+									class="cmplz-consent-checkbox cmplz-functional"
+									size="40"
+									value="1"/>
+							<label class="cmplz-label" for="cmplz-functional-optin"><span class="screen-reader-text">Funzionale</span></label>
+						</span>
+						Sempre attivo					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-functional-1-optin"
+							aria-labelledby="cmplz-title-functional-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-functional-1-optin" hidden>
+					<span class="cmplz-description-functional">L'archiviazione tecnica o l'accesso sono strettamente necessari al fine legittimo di consentire l'uso di un servizio specifico esplicitamente richiesto dall'abbonato o dall'utente, o al solo scopo di effettuare la trasmissione di una comunicazione su una rete di comunicazione elettronica.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-preferences">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-preferences-1-optin">Preferenze</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-preferences-optin"
+								data-category="cmplz_preferences"
+								class="cmplz-consent-checkbox cmplz-preferences"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-preferences-optin"><span class="screen-reader-text">Preferenze</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-preferences-1-optin"
+							aria-labelledby="cmplz-title-preferences-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-preferences-1-optin" hidden>
+					<span class="cmplz-description-preferences">L'archiviazione tecnica o l'accesso sono necessari per lo scopo legittimo di memorizzare le preferenze che non sono richieste dall'abbonato o dall'utente.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-statistics">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-statistics-1-optin">Statistiche</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-statistics-optin"
+								data-category="cmplz_statistics"
+								class="cmplz-consent-checkbox cmplz-statistics"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-statistics-optin"><span class="screen-reader-text">Statistiche</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-statistics-1-optin"
+							aria-labelledby="cmplz-title-statistics-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-statistics-1-optin" hidden>
+					<span class="cmplz-description-statistics">L'archiviazione tecnica o l'accesso che viene utilizzato esclusivamente per scopi statistici.</span>
+					<span class="cmplz-description-statistics-anonymous">L'archiviazione tecnica o l'accesso che viene utilizzato esclusivamente per scopi statistici anonimi. Senza un mandato di comparizione, una conformità volontaria da parte del vostro Fornitore di Servizi Internet, o ulteriori registrazioni da parte di terzi, le informazioni memorizzate o recuperate per questo scopo da sole non possono di solito essere utilizzate per l'identificazione.</span>
+				</div>
+			</div>
+
+			<div class="cmplz-category cmplz-marketing">
+				<div class="cmplz-category-header">
+					<span class="cmplz-category-title" id="cmplz-title-marketing-1-optin">Marketing</span>
+					<span class="cmplz-banner-checkbox">
+						<input type="checkbox"
+								id="cmplz-marketing-optin"
+								data-category="cmplz_marketing"
+								class="cmplz-consent-checkbox cmplz-marketing"
+								size="40"
+								value="1"/>
+						<label class="cmplz-label" for="cmplz-marketing-optin"><span class="screen-reader-text">Marketing</span></label>
+					</span>
+					<button class="cmplz-category-toggle"
+							aria-expanded="false"
+							aria-controls="cmplz-desc-marketing-1-optin"
+							aria-labelledby="cmplz-title-marketing-1-optin">
+						<span class="cmplz-icon cmplz-open">
+							<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" height="18"><path d="M224 416c-8.188 0-16.38-3.125-22.62-9.375l-192-192c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L224 338.8l169.4-169.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-192 192C240.4 412.9 232.2 416 224 416z"/></svg>
+						</span>
+					</button>
+				</div>
+				<div class="cmplz-description" id="cmplz-desc-marketing-1-optin" hidden>
+					<span class="cmplz-description-marketing">L'archiviazione tecnica o l'accesso sono necessari per creare profili di utenti per inviare pubblicità, o per tracciare l'utente su un sito web o su diversi siti web per scopi di marketing simili.</span>
+				</div>
+			</div>
+		</div><!-- categories end -->
+			</div>
+
+	<div class="cmplz-links cmplz-information">
+		<ul>
+			<li><a class="cmplz-link cmplz-manage-options cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Gestisci opzioni</a></li>
+			<li><a class="cmplz-link cmplz-manage-third-parties cookie-statement" href="#" data-relative_url="#cmplz-cookies-overview">Gestisci servizi</a></li>
+			<li><a class="cmplz-link cmplz-manage-vendors tcf cookie-statement" href="#" data-relative_url="#cmplz-tcf-wrapper">Gestisci {vendor_count} fornitori</a></li>
+			<li><a class="cmplz-link cmplz-external cmplz-read-more-purposes tcf" target="_blank" rel="noopener noreferrer nofollow" href="https://cookiedatabase.org/tcf/purposes/" aria-label="Read more about TCF purposes on Cookie Database">Per saperne di più su questi scopi</a></li>
+		</ul>
+			</div>
+
+	<div class="cmplz-divider cmplz-footer"></div>
+
+	<div class="cmplz-buttons">
+		<button class="cmplz-btn cmplz-accept">Accetta</button>
+		<button class="cmplz-btn cmplz-deny">Nega</button>
+		<button class="cmplz-btn cmplz-view-preferences">Visualizza le preferenze</button>
+		<button class="cmplz-btn cmplz-save-preferences">Salva preferenze</button>
+		<a class="cmplz-btn cmplz-manage-options tcf cookie-statement" href="#" data-relative_url="#cmplz-manage-consent-container">Visualizza le preferenze</a>
+			</div>
+
+
+	<div class="cmplz-documents cmplz-links">
+		<ul>
+			<li><a class="cmplz-link cookie-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link privacy-statement" href="#" data-relative_url="">{title}</a></li>
+			<li><a class="cmplz-link impressum" href="#" data-relative_url="">{title}</a></li>
+		</ul>
+			</div>
+</div>
+</div>
+					<div id="cmplz-manage-consent" data-nosnippet="true"><button class="cmplz-btn cmplz-hidden cmplz-manage-consent manage-consent-1" aria-haspopup="dialog" aria-controls="cmplz-cookiebanner-1-optin">Gestisci consenso</button>
+
+</div><script id="cmplz-cookiebanner-js-extra">
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"15","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"../wp-json/complianz/v1/","locale":"lang=it&locale=it_IT","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"8","cookie_path":"/","categories":{"statistics":"statistiche","marketing":"marketing"},"tcf_active":"","placeholdertext":"Fai clic per accettare i cookie {category} e abilitare questo contenuto","css_file":"../wp-content/uploads/complianz/css/banner-1-optin.css?v=15","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"../cookie-policy-ue/"},"privacy-statement":{"title":"Privacy Policy","url":"../privacy-policy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Fai clic per accettare i cookie {category} e abilitare questo contenuto","iapi_nav":"fallback","is_cookiepolicy_page":""};
+//# sourceURL=cmplz-cookiebanner-js-extra
+</script>
+<script defer id="cmplz-cookiebanner-js" src="../wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js"></script>
 <script id="wp-emoji-settings" type="application/json">
 {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"../wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
 </script>
