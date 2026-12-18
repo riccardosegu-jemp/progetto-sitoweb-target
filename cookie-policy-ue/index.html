@@ -707,6 +707,17 @@ a[href*="instagram.com/targetprato"] strong {
 	gap: 12px !important;
 }
 
+/* footer desktop: il logo non si rimpicciolisce mai; se accanto alle tre colonne non c'e spazio (sotto circa 1520px) va a capo sotto di loro. Le colonne restano come sono. */
+@media (min-width: 1101px) {
+	footer .wp-block-group.is-layout-flex:has(> figure.wp-block-image) {
+		flex-wrap: wrap !important;
+	}
+	
+	footer .wp-block-group.is-layout-flex > figure.wp-block-image {
+		flex-shrink: 0;
+	}
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1405,7 +1416,7 @@ a[href*="instagram.com/targetprato"] strong {
 59100 Prato (PO)</span><br>
                       <span class="cmplz-contact-country">Italia</span><br>
                       <span class="cmplz-contact-domain">Sito web: <a href="https://www.targetprato.it">https://www.targetprato.it</a></span><br>
-                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">&#105;n&#102;&#111;@<span class="cmplz-fmail-domain">ex.&#99;&#111;m</span>t&#97;&#114;&#103;&#101;&#116;&#112;&#114;ato&#46;it</span></span><br>
+                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">in&#102;o@<span class="cmplz-fmail-domain">ex&#46;c&#111;m</span>&#116;arge&#116;p&#114;&#97;t&#111;&#46;&#105;&#116;</span></span><br>
                     <span class="cmplz-contact-telephone">Numero di telefono: +39 0574 38034</span></p><p>Questa politica sui cookie è stata sincronizzata con <a href="https://cookiedatabase.org/" target="_blank">cookiedatabase.org</a> il (non ancora sincronizzato).</p></div></div>
 </div></main>
 

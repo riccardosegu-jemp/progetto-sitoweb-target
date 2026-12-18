@@ -711,6 +711,17 @@ a[href*="instagram.com/targetprato"] strong {
 	gap: 12px !important;
 }
 
+/* footer desktop: il logo non si rimpicciolisce mai; se accanto alle tre colonne non c'e spazio (sotto circa 1520px) va a capo sotto di loro. Le colonne restano come sono. */
+@media (min-width: 1101px) {
+	footer .wp-block-group.is-layout-flex:has(> figure.wp-block-image) {
+		flex-wrap: wrap !important;
+	}
+	
+	footer .wp-block-group.is-layout-flex > figure.wp-block-image {
+		flex-shrink: 0;
+	}
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
