@@ -527,6 +527,32 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	color: #2d2925;
 	margin-left: 8px !important;
 }
+/* carosello prodotti: altezza fissa uguale alla foto, frecce e lineette centrate (senza position) */
+.t-slider .swiper-wrapper, .t-slider .wp-block-jetpack-slideshow_slide {
+	height: 520px !important;
+}
+
+.t-slider .wp-block-jetpack-slideshow_button-prev, .t-slider .wp-block-jetpack-slideshow_button-next {
+	top: 50% !important;
+}
+
+.t-slider .wp-block-jetpack-slideshow_pagination {
+	height: 0 !important;
+	padding: 0 !important;
+	overflow: visible !important;
+}
+
+@media (min-width: 782px) and (max-width: 1100px) {
+	.t-slider .swiper-wrapper, .t-slider .wp-block-jetpack-slideshow_slide {
+		height: 420px !important;
+	}
+}
+
+@media (max-width: 781px) {
+	.t-slider .swiper-wrapper, .t-slider .wp-block-jetpack-slideshow_slide {
+		height: 240px !important;
+	}
+}
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1060,6 +1086,8 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 :root :where(.wp-block-social-links.is-style-logos-only--1){}:root :where(.wp-block-social-links.is-style-logos-only--1 li.wp-social-link){color: currentcolor;}
 /*# sourceURL=block-style-variation-styles-inline-css */
 </style>
+<link rel='stylesheet' id='sbi-tokens-local-css' href='../wp-content/plugins/instagram-feed/assets/tokens/sb-tokens-local.css' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='../wp-content/plugins/instagram-feed/css/sbi-styles.min.css' media='all' />
 <style id="wp-emoji-styles-inline-css">
 
 	img.wp-smiley, img.emoji {
@@ -1210,7 +1238,7 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 59100 Prato (PO)</span><br>
                       <span class="cmplz-contact-country">Italia</span><br>
                       <span class="cmplz-contact-domain">Sito web: <a href="https://www.targetprato.it">https://www.targetprato.it</a></span><br>
-                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">&#105;nfo@<span class="cmplz-fmail-domain">&#101;&#120;&#46;&#99;om</span>ta&#114;get&#112;rat&#111;.i&#116;</span></span><br>
+                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">in&#102;&#111;@<span class="cmplz-fmail-domain">&#101;&#120;.com</span>&#116;a&#114;&#103;&#101;tp&#114;&#97;t&#111;.&#105;t</span></span><br>
                     <span class="cmplz-contact-telephone">Numero di telefono: +39 0574 38034</span></p><p>Questa politica sui cookie è stata sincronizzata con <a href="https://cookiedatabase.org/" target="_blank">cookiedatabase.org</a> il (non ancora sincronizzato).</p></div></div>
 </div></main>
 
@@ -1266,6 +1294,10 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 </div>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/ipsum/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!-- Instagram Feed JS -->
+<script type="text/javascript">
+var sbiajaxurl = "../wp-admin/admin-ajax.php";
 </script>
 <script id="cmplz-cookiebanner-js-extra">
 var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"15","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"../wp-json/complianz/v1/","locale":"lang=it&locale=it_IT","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"8","cookie_path":"/","categories":{"statistics":"statistiche","marketing":"marketing"},"tcf_active":"","placeholdertext":"Fai clic per accettare i cookie {category} e abilitare questo contenuto","css_file":"../wp-content/uploads/complianz/css/banner-1-optin.css?v=15","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"../cookie-policy-ue/"},"privacy-statement":{"title":"Privacy Policy","url":"../privacy-policy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Fai clic per accettare i cookie {category} e abilitare questo contenuto","iapi_nav":"fallback","is_cookiepolicy_page":"1"};
