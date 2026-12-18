@@ -589,6 +589,44 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 		height: 240px !important;
 	}
 }
+/* instagram home: stesse regole del blocco Jetpack Ultimi post di Instagram (servono alla griglia provvisoria e restano valide per il blocco vero) */
+.wp-block-jetpack-instagram-gallery__grid {
+	display: grid;
+	gap: 10px;
+	grid-auto-columns: 1fr;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-columns-3 {
+	grid-template-columns: repeat(3, 1fr);
+}
+
+.wp-block-jetpack-instagram-gallery__grid-columns-4 {
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.wp-block-jetpack-instagram-gallery__grid .wp-block-jetpack-instagram-gallery__grid-post {
+	box-sizing: border-box;
+	display: block;
+	line-height: 0;
+}
+
+.wp-block-jetpack-instagram-gallery__grid .wp-block-jetpack-instagram-gallery__grid-post img {
+	width: 100%;
+	height: 100%;
+	aspect-ratio: 1;
+	object-fit: cover;
+}
+
+@media (max-width: 600px) {
+	.wp-block-jetpack-instagram-gallery__grid.is-stacked-on-mobile {
+		display: block;
+	}
+
+	.wp-block-jetpack-instagram-gallery__grid.is-stacked-on-mobile .wp-block-jetpack-instagram-gallery__grid-post {
+		padding: 10px;
+	}
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
