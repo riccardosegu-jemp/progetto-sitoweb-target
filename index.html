@@ -627,6 +627,79 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	}
 }
 
+/* instagram home (opzione A, 18/12): icona Instagram al passaggio del mouse, play sui reel, pulsante Seguici con icona.
+   Niente position (WordPress.com la toglie) e niente url(): le icone sono disegnate con bordi e gradienti e sovrapposte alla foto con la griglia. */
+.wp-block-jetpack-instagram-gallery__grid .wp-block-jetpack-instagram-gallery__grid-post {
+	display: grid;
+	overflow: hidden;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post img, .wp-block-jetpack-instagram-gallery__grid-post::before, .wp-block-jetpack-instagram-gallery__grid-post::after {
+	grid-area: 1 / 1;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post img {
+	transition: filter .3s ease, transform .5s ease;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post:hover img, .wp-block-jetpack-instagram-gallery__grid-post:focus-visible img {
+	filter: brightness(.6);
+	transform: scale(1.03);
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post::after {
+	content: "";
+	z-index: 2;
+	margin: auto;
+	width: 44px;
+	height: 44px;
+	box-sizing: border-box;
+	border: 3px solid #fbfaf7;
+	border-radius: 13px;
+	background: radial-gradient(circle at 75% 25%, #fbfaf7 0 2.2px, transparent 2.8px), radial-gradient(circle at 50% 50%, transparent 0 7px, #fbfaf7 7.5px 10.5px, transparent 11px);
+	opacity: 0;
+	transition: opacity .3s ease;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post:hover::after, .wp-block-jetpack-instagram-gallery__grid-post:focus-visible::after {
+	opacity: 1;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post.t-ig-reel::before {
+	content: "";
+	z-index: 1;
+	width: 0;
+	height: 0;
+	margin: auto;
+	transform: translateX(3px);
+	border-style: solid;
+	border-width: 16px 0 16px 27px;
+	border-color: transparent transparent transparent #fbfaf7;
+	filter: drop-shadow(0 0 8px rgba(0,0,0,.45));
+	transition: opacity .3s ease;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post.t-ig-reel:hover::before, .wp-block-jetpack-instagram-gallery__grid-post.t-ig-reel:focus-visible::before {
+	opacity: 0;
+}
+
+.t-ig-btn .wp-block-button__link {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.t-ig-btn .wp-block-button__link::before {
+	content: "";
+	flex: none;
+	width: 20px;
+	height: 20px;
+	box-sizing: border-box;
+	border: 2px solid currentColor;
+	border-radius: 6px;
+	background: radial-gradient(circle at 76% 24%, currentColor 0 1.2px, transparent 1.6px), radial-gradient(circle at 50% 50%, transparent 0 3.2px, currentColor 3.6px 5.4px, transparent 5.8px);
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1423,11 +1496,25 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 
 
 <div class="wp-block-group alignfull has-background is-layout-flow wp-container-core-group-is-layout-67c66a66 wp-block-group-is-layout-flow" style="background-color:#fbfaf7;margin-top:0;margin-bottom:0;padding-top:100px;padding-right:100px;padding-bottom:200px;padding-left:100px">
+<div class="wp-block-group is-content-justification-space-between is-nowrap is-layout-flex wp-container-core-group-is-layout-b2cbce7c wp-block-group-is-layout-flex">
+<div class="wp-block-group is-vertical is-layout-flex wp-container-core-group-is-layout-1fff0298 wp-block-group-is-layout-flex">
 <h2 class="wp-block-heading has-text-color has-gloock-font-family" style="color:#2d2925;margin-top:0;margin-bottom:0;font-size:clamp(35.2px, 2.2rem + ((1vw - 3.2px) * 3), 64px);font-weight:400;line-height:normal">Instagram</h2>
 
 
 
-<div class="wp-block-jetpack-instagram-gallery__grid wp-block-jetpack-instagram-gallery__grid-columns-3 is-stacked-on-mobile"><a class="wp-block-jetpack-instagram-gallery__grid-post" href="https://www.instagram.com/p/DYrJzErMwmR/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="The new FW28 collection coming! #fw28 #collection #knittedfabric #raschelfabric" src="wp-content/uploads/2026/12/instagram-provvisorio-fw28.jpg" loading="lazy" /></a><a class="wp-block-jetpack-instagram-gallery__grid-post" href="https://www.instagram.com/reel/DYW1nwUseh_/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="Tessuto a maglia rosa a scacchi, reel di Target" src="wp-content/uploads/2026/12/instagram-provvisorio-reel-rosa.jpg" loading="lazy" /></a><a class="wp-block-jetpack-instagram-gallery__grid-post" href="https://www.instagram.com/reel/DYUIZUFMuyS/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="Tessuto jacquard Après Ski con sciatori e abeti, reel di Target" src="wp-content/uploads/2026/12/instagram-provvisorio-reel-apres-ski.jpg" loading="lazy" /></a></div>
+<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;margin-top:0;margin-bottom:0;font-size:clamp(15.747px, 0.984rem + ((1vw - 3.2px) * 0.86), 24px);font-weight:300;line-height:1.2"><a href="https://www.instagram.com/targetprato/" target="_blank" rel="noreferrer noopener">@targetprato</a> · Tessuti a maglia</p>
+</div>
+
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button has-custom-font-size t-ig-btn has-mona-sans-font-family" style="font-size:clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.625), 20px);font-weight:400;line-height:normal"><a class="wp-block-button__link has-text-color has-background has-border-color wp-element-button" href="https://www.instagram.com/targetprato/" style="border-color:#2d2925;border-width:2px;border-radius:0px;color:#2d2925;background-color:#fbfaf7;padding-top:10px;padding-right:24px;padding-bottom:10px;padding-left:24px" target="_blank" rel="noreferrer noopener">Seguici su Instagram →</a></div>
+</div>
+</div>
+
+
+
+<div class="wp-block-jetpack-instagram-gallery__grid wp-block-jetpack-instagram-gallery__grid-columns-3 is-stacked-on-mobile"><a class="wp-block-jetpack-instagram-gallery__grid-post" href="https://www.instagram.com/p/DYrJzErMwmR/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="The new FW28 collection coming! #fw28 #collection #knittedfabric #raschelfabric" src="wp-content/uploads/2026/12/instagram-provvisorio-fw28.jpg" loading="lazy" /></a><a class="wp-block-jetpack-instagram-gallery__grid-post t-ig-reel" href="https://www.instagram.com/reel/DYW1nwUseh_/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="Tessuto a maglia rosa a scacchi, reel di Target" src="wp-content/uploads/2026/12/instagram-provvisorio-reel-rosa.jpg" loading="lazy" /></a><a class="wp-block-jetpack-instagram-gallery__grid-post t-ig-reel" href="https://www.instagram.com/reel/DYUIZUFMuyS/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="Tessuto jacquard Après Ski con sciatori e abeti, reel di Target" src="wp-content/uploads/2026/12/instagram-provvisorio-reel-apres-ski.jpg" loading="lazy" /></a></div>
 
 
 </div>

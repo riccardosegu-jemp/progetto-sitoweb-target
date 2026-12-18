@@ -627,6 +627,79 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	}
 }
 
+/* instagram home (opzione A, 18/12): icona Instagram al passaggio del mouse, play sui reel, pulsante Seguici con icona.
+   Niente position (WordPress.com la toglie) e niente url(): le icone sono disegnate con bordi e gradienti e sovrapposte alla foto con la griglia. */
+.wp-block-jetpack-instagram-gallery__grid .wp-block-jetpack-instagram-gallery__grid-post {
+	display: grid;
+	overflow: hidden;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post img, .wp-block-jetpack-instagram-gallery__grid-post::before, .wp-block-jetpack-instagram-gallery__grid-post::after {
+	grid-area: 1 / 1;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post img {
+	transition: filter .3s ease, transform .5s ease;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post:hover img, .wp-block-jetpack-instagram-gallery__grid-post:focus-visible img {
+	filter: brightness(.6);
+	transform: scale(1.03);
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post::after {
+	content: "";
+	z-index: 2;
+	margin: auto;
+	width: 44px;
+	height: 44px;
+	box-sizing: border-box;
+	border: 3px solid #fbfaf7;
+	border-radius: 13px;
+	background: radial-gradient(circle at 75% 25%, #fbfaf7 0 2.2px, transparent 2.8px), radial-gradient(circle at 50% 50%, transparent 0 7px, #fbfaf7 7.5px 10.5px, transparent 11px);
+	opacity: 0;
+	transition: opacity .3s ease;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post:hover::after, .wp-block-jetpack-instagram-gallery__grid-post:focus-visible::after {
+	opacity: 1;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post.t-ig-reel::before {
+	content: "";
+	z-index: 1;
+	width: 0;
+	height: 0;
+	margin: auto;
+	transform: translateX(3px);
+	border-style: solid;
+	border-width: 16px 0 16px 27px;
+	border-color: transparent transparent transparent #fbfaf7;
+	filter: drop-shadow(0 0 8px rgba(0,0,0,.45));
+	transition: opacity .3s ease;
+}
+
+.wp-block-jetpack-instagram-gallery__grid-post.t-ig-reel:hover::before, .wp-block-jetpack-instagram-gallery__grid-post.t-ig-reel:focus-visible::before {
+	opacity: 0;
+}
+
+.t-ig-btn .wp-block-button__link {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.t-ig-btn .wp-block-button__link::before {
+	content: "";
+	flex: none;
+	width: 20px;
+	height: 20px;
+	box-sizing: border-box;
+	border: 2px solid currentColor;
+	border-radius: 6px;
+	background: radial-gradient(circle at 76% 24%, currentColor 0 1.2px, transparent 1.6px), radial-gradient(circle at 50% 50%, transparent 0 3.2px, currentColor 3.6px 5.4px, transparent 5.8px);
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
