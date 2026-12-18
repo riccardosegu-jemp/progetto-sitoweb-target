@@ -547,6 +547,37 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	overflow: visible !important;
 }
 
+/* feedback designer 18/12: ombra solo su Target e Storia, spazio testo-pulsanti, angoli a 0, frecce disegnate */
+.target-card:has(img[src*="prodotti"]) .wp-block-cover__inner-container > .wp-block-heading, .target-card:has(img[src*="prodotti"]) .wp-block-cover__inner-container > p {
+	filter: none;
+}
+
+.t-s24 > .t-btns:not(:first-child) {
+	margin-top: 24px !important;
+}
+
+.wp-block-image img {
+	border-radius: 0 !important;
+}
+
+.t-slider .wp-block-jetpack-slideshow_button-prev::after, .t-slider .wp-block-jetpack-slideshow_button-next::after {
+	content: "" !important;
+	width: 16px !important;
+	height: 16px !important;
+	font-size: 0 !important;
+	flex: none !important;
+	background: linear-gradient(#fbfaf7, #fbfaf7) right top / 7px 1.5px no-repeat, linear-gradient(#fbfaf7, #fbfaf7) right top / 1.5px 7px no-repeat, linear-gradient(to bottom right, transparent 46.7%, #fbfaf7 46.7%, #fbfaf7 53.3%, transparent 53.3%) !important;
+	transform: rotate(45deg);
+}
+
+.t-slider .wp-block-jetpack-slideshow_button-prev::after {
+	transform: rotate(-135deg);
+}
+
+.t-slider .swiper-navigation-icon {
+	display: none !important;
+}
+
 @media (min-width: 782px) and (max-width: 1100px) {
 	.t-slider .swiper-wrapper, .t-slider .wp-block-jetpack-slideshow_slide {
 		height: 420px !important;
@@ -864,6 +895,8 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 
 	.t-slider .wp-block-jetpack-slideshow_button-prev::after, .t-slider .wp-block-jetpack-slideshow_button-next::after {
 		font-size: 36px !important;
+		width: 13px !important;
+		height: 13px !important;
 	}
 
 	/* archive grid on "La nostra storia": two images per row */
@@ -1203,7 +1236,7 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 
 
 <main id="wp--skip-link--target" class="wp-block-group has-global-padding is-layout-constrained wp-container-core-group-is-layout-d232bca5 wp-block-group-is-layout-constrained" style="margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><div class="entry-content alignfull wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained">
-<div class="wp-block-cover alignfull is-light" style="margin-top:0;margin-bottom:0;min-height:700px;aspect-ratio:unset;"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img decoding="async" width="2334" height="2560" class="wp-block-cover__image-background wp-image-147" alt="Macchine per maglieria circolare nello stabilimento storico" src="../wp-content/uploads/2026/12/storia_01_upscaled-scaled.jpg" style="object-position:50% 45%" data-object-fit="cover" data-object-position="50% 45%" srcset="../wp-content/uploads/2026/12/storia_01_upscaled-scaled.jpg 2334w, ../wp-content/uploads/2026/12/storia_01_upscaled-274x300.jpg 274w, ../wp-content/uploads/2026/12/storia_01_upscaled-934x1024.jpg 934w, ../wp-content/uploads/2026/12/storia_01_upscaled-768x842.jpg 768w, ../wp-content/uploads/2026/12/storia_01_upscaled-1400x1536.jpg 1400w, ../wp-content/uploads/2026/12/storia_01_upscaled-1867x2048.jpg 1867w" sizes="(max-width: 2334px) 100vw, 2334px" /><div class="wp-block-cover__inner-container is-layout-flow wp-block-cover-is-layout-flow">
+<div class="wp-block-cover alignfull is-light" style="margin-top:0;margin-bottom:0;min-height:700px;aspect-ratio:unset;"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img decoding="async" width="658" height="722" class="wp-block-cover__image-background wp-image-31" alt="Macchine per maglieria circolare nello stabilimento storico" src="../wp-content/uploads/2026/12/storia-01.png" style="object-position:50% 45%" data-object-fit="cover" data-object-position="50% 45%" srcset="../wp-content/uploads/2026/12/storia-01.png 658w, ../wp-content/uploads/2026/12/storia-01-273x300.png 273w" sizes="(max-width: 658px) 100vw, 658px" /><div class="wp-block-cover__inner-container is-layout-flow wp-block-cover-is-layout-flow">
 <p class="wp-block-paragraph"></p>
 </div></div>
 

@@ -547,6 +547,37 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	overflow: visible !important;
 }
 
+/* feedback designer 18/12: ombra solo su Target e Storia, spazio testo-pulsanti, angoli a 0, frecce disegnate */
+.target-card:has(img[src*="prodotti"]) .wp-block-cover__inner-container > .wp-block-heading, .target-card:has(img[src*="prodotti"]) .wp-block-cover__inner-container > p {
+	filter: none;
+}
+
+.t-s24 > .t-btns:not(:first-child) {
+	margin-top: 24px !important;
+}
+
+.wp-block-image img {
+	border-radius: 0 !important;
+}
+
+.t-slider .wp-block-jetpack-slideshow_button-prev::after, .t-slider .wp-block-jetpack-slideshow_button-next::after {
+	content: "" !important;
+	width: 16px !important;
+	height: 16px !important;
+	font-size: 0 !important;
+	flex: none !important;
+	background: linear-gradient(#fbfaf7, #fbfaf7) right top / 7px 1.5px no-repeat, linear-gradient(#fbfaf7, #fbfaf7) right top / 1.5px 7px no-repeat, linear-gradient(to bottom right, transparent 46.7%, #fbfaf7 46.7%, #fbfaf7 53.3%, transparent 53.3%) !important;
+	transform: rotate(45deg);
+}
+
+.t-slider .wp-block-jetpack-slideshow_button-prev::after {
+	transform: rotate(-135deg);
+}
+
+.t-slider .swiper-navigation-icon {
+	display: none !important;
+}
+
 @media (min-width: 782px) and (max-width: 1100px) {
 	.t-slider .swiper-wrapper, .t-slider .wp-block-jetpack-slideshow_slide {
 		height: 420px !important;
@@ -864,6 +895,8 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 
 	.t-slider .wp-block-jetpack-slideshow_button-prev::after, .t-slider .wp-block-jetpack-slideshow_button-next::after {
 		font-size: 36px !important;
+		width: 13px !important;
+		height: 13px !important;
 	}
 
 	/* archive grid on "La nostra storia": two images per row */
