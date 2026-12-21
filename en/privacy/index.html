@@ -788,6 +788,15 @@ a[href*="instagram.com/targetprato"] strong {
 	background-color: rgba(251,250,247,.2) !important;
 }
 
+/* Home, card delle fiere: al massimo quadrate, alte fino a 354px. Tra telefono e computer
+   largo le colonne si stringono e, con l'altezza fissa, il ritaglio tagliava i titoli dei
+   cartoncini (THE VIEW, MILANO UNICA). Su computer largo restano 354px come prima. */
+.t-evimg.is-resized img {
+	height: auto !important;
+	aspect-ratio: 1 / 1;
+	max-height: 354px;
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {

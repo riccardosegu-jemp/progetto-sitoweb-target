@@ -793,6 +793,15 @@ a[href*="instagram.com/targetprato"] strong {
 	background-color: rgba(251,250,247,.2) !important;
 }
 
+/* Home, card delle fiere: al massimo quadrate, alte fino a 354px. Tra telefono e computer
+   largo le colonne si stringono e, con l'altezza fissa, il ritaglio tagliava i titoli dei
+   cartoncini (THE VIEW, MILANO UNICA). Su computer largo restano 354px come prima. */
+.t-evimg.is-resized img {
+	height: auto !important;
+	aspect-ratio: 1 / 1;
+	max-height: 354px;
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1513,7 +1522,7 @@ a[href*="instagram.com/targetprato"] strong {
 
 
 
-<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;margin-top:0;margin-bottom:0;font-size:clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.625), 20px);line-height:normal">In <strong>2026</strong> Target joined <strong><a href="https://www.texmodatessuti.com/" target="_blank" rel="noreferrer noopener" style="color:#2d2925;text-decoration:underline">Texmoda Tessuti</a></strong>, a Prato company with more than forty years of history in womenswear fabrics. Two companies born in the same district, sharing the same care for <strong>materials, research</strong> and <strong>Made in Italy</strong>.<br><br>The union brings together complementary skills: Target’s experience in <strong>knits and raschel</strong>, and Texmoda’s in <strong>woven fabrics</strong>.<br><br>For our customers this means a wider range and a single point of contact, with the same <strong>flexibility</strong> and attention to service that have always set us apart.</p>
+<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;margin-top:0;margin-bottom:0;font-size:clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.625), 20px);line-height:normal">In <strong>2026</strong> Target joined <strong><a href="https://www.texmodatessuti.com/en/home-eng/" target="_blank" rel="noreferrer noopener" style="color:#2d2925;text-decoration:underline">Texmoda Tessuti</a></strong>, a Prato company with more than forty years of history in womenswear fabrics. Two companies born in the same district, sharing the same care for <strong>materials, research</strong> and <strong>Made in Italy</strong>.<br><br>The union brings together complementary skills: Target’s experience in <strong>knits and raschel</strong>, and Texmoda’s in <strong>woven fabrics</strong>.<br><br>For our customers this means a wider range and a single point of contact, with the same <strong>flexibility</strong> and attention to service that have always set us apart.</p>
 </div>
 </div>
 </div>

@@ -793,6 +793,15 @@ a[href*="instagram.com/targetprato"] strong {
 	background-color: rgba(251,250,247,.2) !important;
 }
 
+/* Home, card delle fiere: al massimo quadrate, alte fino a 354px. Tra telefono e computer
+   largo le colonne si stringono e, con l'altezza fissa, il ritaglio tagliava i titoli dei
+   cartoncini (THE VIEW, MILANO UNICA). Su computer largo restano 354px come prima. */
+.t-evimg.is-resized img {
+	height: auto !important;
+	aspect-ratio: 1 / 1;
+	max-height: 354px;
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1469,7 +1478,7 @@ a[href*="instagram.com/targetprato"] strong {
 
 
 
-<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;margin-top:0;margin-bottom:0;font-size:clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.625), 20px);line-height:normal">Trasformiamo le <strong>idee</strong> dei clienti in <strong>tessuti su misura.</strong><br><br>Seguiamo ogni progetto dal primo campione alla produzione, con risposte rapide e tempi certi. Non poniamo limiti di quantità: che servano pochi metri o grandi volumi, troviamo sempre il modo di realizzarli.<br><br>Le finiture nascono con la stessa logica: polsi, colli, nastri, balze e pompon vengono creati in coordinato con i nostri tessuti o su campione, perché ogni capo finito esprima al meglio il suo carattere.</p>
+<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;margin-top:0;margin-bottom:0;font-size:clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.625), 20px);line-height:normal">Trasformiamo le <strong>idee</strong> dei clienti in <strong>tessuti su misura.</strong><br><br>Seguiamo ogni progetto <strong>dal primo campione alla produzione</strong>, con <strong>risposte rapide</strong> e <strong>tempi certi</strong>. Non poniamo limiti di quantità: che servano pochi metri o grandi volumi, troviamo sempre il modo di realizzarli.<br><br>Le <strong>finiture</strong> nascono con la stessa logica: polsi, colli, nastri, balze e pompon vengono creati <strong>in coordinato con i nostri tessuti</strong> o <strong>su campione</strong>, perché ogni capo finito esprima al meglio il suo carattere.</p>
 </div>
 </div>
 </div>

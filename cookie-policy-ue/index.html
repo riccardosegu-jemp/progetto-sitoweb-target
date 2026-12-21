@@ -788,6 +788,15 @@ a[href*="instagram.com/targetprato"] strong {
 	background-color: rgba(251,250,247,.2) !important;
 }
 
+/* Home, card delle fiere: al massimo quadrate, alte fino a 354px. Tra telefono e computer
+   largo le colonne si stringono e, con l'altezza fissa, il ritaglio tagliava i titoli dei
+   cartoncini (THE VIEW, MILANO UNICA). Su computer largo restano 354px come prima. */
+.t-evimg.is-resized img {
+	height: auto !important;
+	aspect-ratio: 1 / 1;
+	max-height: 354px;
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1473,7 +1482,7 @@ a[href*="instagram.com/targetprato"] strong {
 59100 Prato (PO)</span><br>
                       <span class="cmplz-contact-country">Italia</span><br>
                       <span class="cmplz-contact-domain">Sito web: <a href="https://www.targetprato.it">https://www.targetprato.it</a></span><br>
-                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">inf&#111;@<span class="cmplz-fmail-domain">e&#120;&#46;&#99;o&#109;</span>targe&#116;pr&#97;&#116;&#111;&#46;&#105;&#116;</span></span><br>
+                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">&#105;&#110;&#102;o@<span class="cmplz-fmail-domain">ex.c&#111;&#109;</span>targ&#101;&#116;pra&#116;o.&#105;t</span></span><br>
                     <span class="cmplz-contact-telephone">Numero di telefono: +39 0574 38034</span></p></div></div>
 </div></main>
 

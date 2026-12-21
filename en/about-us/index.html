@@ -793,6 +793,15 @@ a[href*="instagram.com/targetprato"] strong {
 	background-color: rgba(251,250,247,.2) !important;
 }
 
+/* Home, card delle fiere: al massimo quadrate, alte fino a 354px. Tra telefono e computer
+   largo le colonne si stringono e, con l'altezza fissa, il ritaglio tagliava i titoli dei
+   cartoncini (THE VIEW, MILANO UNICA). Su computer largo restano 354px come prima. */
+.t-evimg.is-resized img {
+	height: auto !important;
+	aspect-ratio: 1 / 1;
+	max-height: 354px;
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1469,7 +1478,7 @@ a[href*="instagram.com/targetprato"] strong {
 
 
 
-<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;margin-top:0;margin-bottom:0;font-size:clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.625), 20px);line-height:normal">We turn our customers’ <strong>ideas</strong> into <strong>custom fabrics.</strong><br><br>We follow every project from the first sample to production, with quick answers and reliable lead times. We set no minimum quantities: whether you need a few metres or large volumes, we always find a way to make them.<br><br>Our trimmings follow the same approach: cuffs, collars, tapes, flounces and pompoms are made to match our fabrics or to sample, so that every finished garment shows its character at its best.</p>
+<p class="has-text-color has-mona-sans-font-family wp-block-paragraph" style="color:#2d2925;margin-top:0;margin-bottom:0;font-size:clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.625), 20px);line-height:normal">We turn our customers’ <strong>ideas</strong> into <strong>custom fabrics.</strong><br><br>We follow every project <strong>from the first sample to production</strong>, with <strong>quick answers</strong> and <strong>reliable lead times</strong>. We set no minimum quantities: whether you need a few metres or large volumes, we always find a way to make them.<br><br>Our <strong>trimmings</strong> follow the same approach: cuffs, collars, tapes, flounces and pompoms are made <strong>to match our fabrics</strong> or <strong>to sample</strong>, so that every finished garment shows its character at its best.</p>
 </div>
 </div>
 </div>
