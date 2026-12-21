@@ -69,6 +69,25 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 	justify-content: flex-end;
 }
 
+/* header desktop stretto (1101-1300px): logo, pulsanti e lingua non si comprimono e Collezioni non va a capo sotto Contatti; si stringono invece gli spazi del menu */
+.target-header > .wp-block-image, .target-header > .wp-block-buttons, .target-header > .t-lang {
+	min-width: max-content;
+}
+
+.target-header > .wp-block-buttons {
+	flex-wrap: nowrap;
+}
+
+@media (min-width: 1101px) and (max-width: 1300px) {
+	body .target-header {
+		gap: 20px;
+	}
+
+	.target-header > .target-nav {
+		gap: 4px;
+	}
+}
+
 .target-nav {
 	justify-content: center;
 	display: flex;
@@ -1416,7 +1435,7 @@ a[href*="instagram.com/targetprato"] strong {
 59100 Prato (PO)</span><br>
                       <span class="cmplz-contact-country">Italy</span><br>
                       <span class="cmplz-contact-domain">Website: <a href="https://www.targetprato.it">https://www.targetprato.it</a></span><br>
-                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">&#105;&#110;fo@<span class="cmplz-fmail-domain">&#101;x.&#99;om</span>targe&#116;pr&#97;t&#111;.i&#116;</span></span><br>
+                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">in&#102;&#111;@<span class="cmplz-fmail-domain">&#101;x.&#99;o&#109;</span>&#116;&#97;rge&#116;prat&#111;.i&#116;</span></span><br>
                     <span class="cmplz-contact-telephone">Phone number: +39 0574 38034</span></p><p>This Cookie Policy was synchronized with <a href="https://cookiedatabase.org/" target="_blank">cookiedatabase.org</a> on (not synced yet).</p></div></div>
 </div></main>
 
