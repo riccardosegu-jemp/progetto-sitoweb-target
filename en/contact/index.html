@@ -754,6 +754,33 @@ a[href*="instagram.com/targetprato"] strong {
 	}
 }
 
+/* Hover dei pulsanti (21/12): al passaggio del mouse, o con il focus da tastiera, il fondo cambia leggermente tono.
+   I colori dei pulsanti sono scritti nei blocchi (stile in linea), per questo servono !important e i selettori sullo stile. */
+.wp-block-button__link, .cmplz-cookiebanner .cmplz-btn {
+	transition: background-color .2s ease, border-color .2s ease;
+}
+
+/* pulsanti scuri: un marrone appena più chiaro */
+.wp-block-button__link[style*="background-color:#2d2925"]:is(:hover, :focus-visible), .t-btns .t-dark .wp-block-button__link:is(:hover, :focus-visible), .target-form .wp-block-button__link:is(:hover, :focus-visible), .target-form button[type=submit]:is(:hover, :focus-visible), .cmplz-cookiebanner .cmplz-btn.cmplz-accept:is(:hover, :focus-visible) {
+	background-color: #4a433c !important;
+	border-color: #4a433c !important;
+}
+
+/* pulsanti chiari e solo bordo: un beige leggero */
+.wp-block-button__link[style*="background-color:#fbfaf7"]:is(:hover, :focus-visible), .t-btns :is(.t-light, .t-ghost) .wp-block-button__link:is(:hover, :focus-visible), .cmplz-cookiebanner .cmplz-btn:is(.cmplz-deny, .cmplz-view-preferences, .cmplz-save-preferences):is(:hover, :focus-visible) {
+	background-color: #ece6df !important;
+}
+
+/* "Collezioni" nell'header, sul beige: un beige più scuro */
+.wp-block-button__link[style*="background-color:#c5ad95"]:is(:hover, :focus-visible) {
+	background-color: #b39a81 !important;
+}
+
+/* bordo chiaro sulle foto ("Accedi alla collezione digitale"): velo chiaro */
+.wp-block-button__link[style*="border-color:#fbfaf7"]:is(:hover, :focus-visible) {
+	background-color: rgba(251,250,247,.2) !important;
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1333,7 +1360,7 @@ a[href*="instagram.com/targetprato"] strong {
 </style>
 <link rel='stylesheet' id='cmplz-banner-1-optin-css' href='../../wp-content/uploads/complianz/css/banner-1-optin.css' media='all' />
 <link rel="canonical" href="./" />
-<style id="target-a11y">h2[data-t-h3]{letter-spacing:-0.16px}.t-video-toggle{position:absolute;right:20px;bottom:20px;z-index:3;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(45,41,37,.8);color:#fbfaf7;cursor:pointer;display:flex;align-items:center;justify-content:center}.t-video-toggle:hover{background:#2d2925}.t-video-toggle:focus-visible{outline:3px solid #2d2925;outline-offset:3px;box-shadow:0 0 0 2px #fbfaf7}.t-video-toggle svg{width:18px;height:18px;fill:currentColor}.wp-block-jetpack-slideshow.t-slider .wp-block-jetpack-slideshow_button-pause{display:block!important;z-index:2;width:44px;height:44px;top:16px;inset-inline-end:16px;border-radius:50%;background-color:#fbfaf7;background-size:22px;opacity:1;box-shadow:0 1px 4px rgba(45,41,37,.35)}.wp-block-jetpack-slideshow.t-slider .wp-block-jetpack-slideshow_button-pause:focus-visible{outline:3px solid #2d2925;outline-offset:2px}</style><style id="target-i18n">.target-header>.t-lang{display:block;margin:0;font-family:var(--wp--preset--font-family--manrope);font-size:18px;font-weight:500;line-height:24px;color:#2d2925;white-space:nowrap}.t-lang a{color:inherit;text-decoration:none}.t-lang a:hover,.t-lang a:focus-visible{text-decoration:underline}.t-lang a[aria-current]{font-weight:800}.t-lang-sep{margin:0 6px;opacity:.7}</style>			<style>.cmplz-hidden {
+<style id="target-a11y">h2[data-t-h3]{letter-spacing:-0.16px}</style><style id="target-i18n">.target-header>.t-lang{display:block;margin:0;font-family:var(--wp--preset--font-family--manrope);font-size:18px;font-weight:500;line-height:24px;color:#2d2925;white-space:nowrap}.t-lang a{color:inherit;text-decoration:none}.t-lang a:hover,.t-lang a:focus-visible{text-decoration:underline}.t-lang a[aria-current]{font-weight:800}.t-lang-sep{margin:0 6px;opacity:.7}</style>			<style>.cmplz-hidden {
 					display: none !important;
 				}
 
@@ -1467,7 +1494,7 @@ a[href*="instagram.com/targetprato"] strong {
 				data-wp-class--is-last-step="state.isLastStep"
 				data-wp-class--is-ajax-form="context.useAjax"
 				novalidate >
-<input type='hidden' name='jetpack_contact_form_jwt' value='eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbmNyeXB0ZWRfYXR0cmlidXRlcyI6Imx1L2hyMTFrUUkwNTgyNXZoNnF6UjJlbFJkYTVxQ3ZXaTZDT08rSXJJbVZrem0xTS9BNUs1aEZZbkJ0aWpBb0xLTURIeCszOFJ1OURzbktJRUdWQ3VTM0todTBuN2EyTEdIRGwvRGdTS1R2UE82Q1lobEpzWUxDekZIa3k4TTVadDJjOTZBeEpWekR2ZTdQSHNKa2ZqTXhtNDFWWXRQc3c2b2JydTdUb21wdkxPekx2K1FubFp6UzdZMGhUS2NET3NTUFQzdWNlRCtXcjFnNkplRFdwUW1vcERhYUJITDBPV1lxYWJXWlBTTEplRVVyMWVtSjJVOTBSMHVEcEVxUGdHUnM1Tm50WVYvWFY2bHhRTEcybkVURnloZ3N1aXBudHRQUkNmNDExVFkxaEduV09tbFBibVNTUFdlSVlSZ2VXRk1vNHJSdzZEUmk0SnhqTVFGbWZJTG1Md2dNMzg5cFpkQ3Jvd0pXS3B3dk51WU1YcW9kVW1SMVBPeG5xNHc1SWpoeElpTi9ZN1dGSzRiYUdSSkxTcVcydkhJK1FYSUI0Szl2S25jaTgyMHVhSEprYUNESWF3N1oxQlJOZ2x5YnlyNDZoaWRqSlBOSjFBMEdyNFJDUmFIY2FZT3E2bzRJZFhXNXhvUlZBK1pBQ28zWmxvT0xaamdhUmFIVGJXSklrSmVUNm9aQUdidktrNXp0Z3FYTW9jdUVwMHZLNmtjN0Q5MW5DajNvVGY0bE9Bajg1SkV5aGhDcjhzZUJZR2FGdlpDUTN6YURlYkZHZnEzcmxndk56eXdIQlJEZkQ4T2RMYmkrNGJzUURuaG5IZzNIWHQ5Qys3RW5LTm5WSy9lbFcrL203ZnVEZmhkZmVDS1BHZVptV2dabUtlOS9aeXh0ZnNYQlpkWjlaTmEzaVdkcldmcVlHaFZJcHdBaGgxUXBNNG9sNTdubDZ1WmYwTnRRaGhoMzk5RkU3L2tpbVFiRVN5R2dpUE5xMWpLcmpaZVBYNWJETlRUU3lCdU5YN0lMRjFnU0xzdnE4cktiQWZsU3M4MXN1Y0tvZVN5L2EyUW9xMkZxNVNrMmJyRUUrY1lTV2s2YzNXTkJqN0EvcStkUlFON0QySHZ5aW1TeVp5UE00VFFnTnN1RmE5VHNScHBvbytONjdyV1EzUEI4WTNnbjZWNVp5ZCtnMHNHMVZJMS9Pcys4RnVKRGpHRUQ0b2ZuT2tKVWd0UU9nZk9IUzZYK3B4V1V6ejVZSzgvRmdSZz09IiwiY29udGVudCI6IlxuPGRpdiBjbGFzcz1cIndwLWJsb2NrLWpldHBhY2stY29udGFjdC1mb3JtIHRhcmdldC1mb3JtXCI-W2NvbnRhY3QtZmllbGQgbGFiZWw9XCJGdWxsIG5hbWVcIiByZXF1aXJlZD1cIjFcIiB3aWR0aD1cIjUwXCIgcGxhY2Vob2xkZXI9XCJKb2huIFNtaXRoXCIgdHlwZT1cIm5hbWVcIi9dXG5cbltjb250YWN0LWZpZWxkIGxhYmVsPVwiQ29tcGFueVwiIHdpZHRoPVwiNTBcIiBwbGFjZWhvbGRlcj1cIkNvbXBhbnkgbmFtZVwiIHR5cGU9XCJ0ZXh0XCIvXVxuXG5bY29udGFjdC1maWVsZCBsYWJlbD1cIkVtYWlsXCIgcmVxdWlyZWQ9XCIxXCIgd2lkdGg9XCI1MFwiIHBsYWNlaG9sZGVyPVwibmFtZUBjb21wYW55LmNvbVwiIHR5cGU9XCJlbWFpbFwiL11cblxuW2NvbnRhY3QtZmllbGQgbGFiZWw9XCJQaG9uZVwiIHdpZHRoPVwiNTBcIiBwbGFjZWhvbGRlcj1cIiszOSBcdTIwMjZcIiB0eXBlPVwidGVsZXBob25lXCIvXVxuXG5bY29udGFjdC1maWVsZCBsYWJlbD1cIk1lc3NhZ2VcIiByZXF1aXJlZD1cIjFcIiBwbGFjZWhvbGRlcj1cIldyaXRlIHlvdXIgcmVxdWVzdCBoZXJlXCIgdHlwZT1cInRleHRhcmVhXCIvXVxuXG5bY29udGFjdC1maWVsZCBjb25zZW50VHlwZT1cImV4cGxpY2l0XCIgZXhwbGljaXRDb25zZW50TWVzc2FnZT1cIiZsdDtzcGFuJmd0O0kgaGF2ZSByZWFkIHRoZSAmbHQ7YSBocmVmPSZxdW90Oy9lbi9wcml2YWN5LyZxdW90OyB0YXJnZXQ9JnF1b3Q7X2JsYW5rJnF1b3Q7IHJlbD0mcXVvdDtub3JlZmVycmVyIG5vb3BlbmVyJnF1b3Q7Jmd0O3ByaXZhY3kgcG9saWN5Jmx0Oy9hJmd0OyBhbmQgY29uc2VudCB0byB0aGUgcHJvY2Vzc2luZyBvZiBteSBwZXJzb25hbCBkYXRhLiAqJmx0Oy9zcGFuJmd0O1wiIHR5cGU9XCJjb25zZW50XCIgaW1wbGljaXRDb25zZW50TWVzc2FnZT1cIkJ5IHN1Ym1pdHRpbmcgeW91ciBpbmZvcm1hdGlvbiYjMDQ0OyB5b3UmIzAzOTtyZSBnaXZpbmcgdXMgcGVybWlzc2lvbiB0byBlbWFpbCB5b3UuIFlvdSBtYXkgdW5zdWJzY3JpYmUgYXQgYW55IHRpbWUuXCIgbGFiZWw9XCJDb25zZW50XCIvXVxuXG48ZGl2IGNsYXNzPVwid3AtYmxvY2stamV0cGFjay1idXR0b24gd3AtYmxvY2stYnV0dG9uXCIgc3R5bGU9XCJcIj48YnV0dG9uIGNsYXNzPVwid3AtYmxvY2stYnV0dG9uX19saW5rXCIgc3R5bGU9XCJcIiBkYXRhLWlkLWF0dHI9XCJwbGFjZWhvbGRlclwiIHR5cGU9XCJzdWJtaXRcIiBkYXRhLXdwLWNsYXNzLS1pcy1zdWJtaXR0aW5nPVwic3RhdGUuaXNTdWJtaXR0aW5nXCIgZGF0YS13cC1iaW5kLS1hcmlhLWRpc2FibGVkPVwic3RhdGUuaXNBcmlhRGlzYWJsZWRcIj5TZW5kIHJlcXVlc3Q8c3BhbiBjbGFzcz1cInNwaW5uZXJcIiBhcmlhLWhpZGRlbj1cInRydWVcIj48c3ZnIHdpZHRoPVwiMjRcIiBoZWlnaHQ9XCIyNFwiIHZpZXdCb3g9XCIwIDAgMjQgMjRcIiB4bWxucz1cImh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnXCI-PHBhdGggZD1cIk0xMiwxQTExLDExLDAsMSwwLDIzLDEyLDExLDExLDAsMCwwLDEyLDFabTAsMTlhOCw4LDAsMSwxLDgtOEE4LDgsMCwwLDEsMTIsMjBaXCIgb3BhY2l0eT1cIi4yNVwiLz48cGF0aCBkPVwiTTEwLjE0LDEuMTZhMTEsMTEsMCwwLDAtOSw4LjkyQTEuNTksMS41OSwwLDAsMCwyLjQ2LDEyLDEuNTIsMS41MiwwLDAsMCw0LjExLDEwLjdhOCw4LDAsMCwxLDYuNjYtNi42MUExLjQyLDEuNDIsMCwwLDAsMTIsMi42OWgwQTEuNTcsMS41NywwLDAsMCwxMC4xNCwxLjE2WlwiPjxhbmltYXRlVHJhbnNmb3JtIGF0dHJpYnV0ZU5hbWU9XCJ0cmFuc2Zvcm1cIiB0eXBlPVwicm90YXRlXCIgZHVyPVwiMC43NXNcIiB2YWx1ZXM9XCIwIDEyIDEyOzM2MCAxMiAxMlwiIHJlcGVhdENvdW50PVwiaW5kZWZpbml0ZVwiLz48L3BhdGg-PC9zdmc-PHNwYW4gY2xhc3M9XCJpcy12aXN1YWxseS1oaWRkZW5cIj5TdWJtaXR0aW5nIGZvcm08L3NwYW4-PC9zcGFuPjwvYnV0dG9uPjwvZGl2PjwvZGl2PlxuIiwiaGFzaCI6IjUzMGU1YTQ0NmQ2ZjZmOTFiNWI1YzUyMjQ4MGQ4YmYyYTRkMTJiNzUiLCJzb3VyY2UiOnsiZW50cnlfdGl0bGUiOiJDb250YWN0IiwiZW50cnlfcGFnZSI6MSwic291cmNlX2lkIjoxODMsInNvdXJjZV90eXBlIjoic2luZ2xlIiwicmVxdWVzdF91cmwiOiJodHRwOi8vdGFyZ2V0LmxvY2FsL2VuL2NvbnRhY3QifSwidmVyc2lvbiI6MiwiY2lwaGVyIjoiYWVzLTI1Ni1nY20ifQ.1HP4_qbPaMoT5UUhmbosFpuJet-444opftKg-IaY9bA' />
+<input type='hidden' name='jetpack_contact_form_jwt' value='eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbmNyeXB0ZWRfYXR0cmlidXRlcyI6IlpzOXZUZm9DamdLcmhkT0EyUzAxN21uR2Nya284b0dZa0hjalp0T2NoUUtvaC9hdGU3WDhucHpZM2ttTHNOa1lGb0h2NWR0Njl4WjgvTTcvWVIrZStzQ0VkVno2RkdoeFNIWkw0R1JmZlBwUWt1aVVrOUtqalU3SzdiaUdZTjFac2VIeEV6cGp3U3doK01FdHJ2MCtPWFlscUJDSzIxUzhBYTJlaTJtelJsWEk4RldjZmJoTHVOejJGZy8zdWNXS3pyNk1odk40elRQNGlqcUIzR3dQNS80YUFVdTg5QWZFaU1KSVVjdVdDYk1CUDdUT2Vvd21nNXVnU2xVWlFJSVlwcHJXeWoxRmRVZ09mRVNqenFRTnRINERKTjlrOEVCdCtWVUg0UFdPWFdEUzJFb0Q5TlY4c1pZSXdKeGl0U2xCUUNWUk8zaERKdXB3eWo5MnZEaTArR1JTT0MwS2dKYUdaeTZUUy9TbDZXSEYwSjcxUzJScHg5TDFueTltSTdCZVFqR2FyendNNDMrU0E5bXE3cldneVpFR1NqZ1Z5K1M3a1ZVVm5qVVA1cE12VjkxeVZSRkNQdjZYcnovb093QmtmM3RqdTFVUWtwSUZDVWc3UWxjN1lVd2tFdjlNMlhVL0tZNXBvb2pqK0VNTlhDTmlZdVZtL1k5UXg2cE1kaUVFUnFKYkFlL3Vya0RVSVVsSUxSTnUrRHBPam5TbXBTUENGZWRVSm1Gdm5CTzVEMHpZd3o5cThtQlUyVHlSUU5pNmlzWHlhMUlDaUJUclJIaUpiamFpWnhxb3lBaGVveTZkZ2tGaDNsa0JwczVPSGpTN2lIaWl3dndkR3ZqWWV0ZzhwNC9YRHAzdUNMeFdUa3UxcXIrOGtjVFFEK1pJbkN3Tm1pOG1RV1VLU0FLa3dtVjR0U1pZVXR1OGhJVTdkVkJUYmVGMXBDVXcveHM1THhscGRQOXcxbmlEZjB2bjhFQkdxeVVJSU00Uml1M3lVaUc2L1g3c3owbzYvcDl3cm5pd1M4ZjlGKzlXb0Jwb00ydllDTFNCOFBqU1daTW14b2IyQ3V4UFY5bG9BWWNXNkhteUxJMUlML0s3V3NzQVJxUkF3T0MvWU56V2NsRUh3VDJzS3VsdSs5OVBQZmt3eG9EVFRscHJKZ1BPaVhhbzJBUUpvY2VtbjBveW40TDJrVTduOVNTRG54dXBYaXloQW12MERTTWRiZmh0aUVybWtPWmFwM0hROEJ3RHVuRm5vdz09IiwiY29udGVudCI6IlxuPGRpdiBjbGFzcz1cIndwLWJsb2NrLWpldHBhY2stY29udGFjdC1mb3JtIHRhcmdldC1mb3JtXCI-W2NvbnRhY3QtZmllbGQgbGFiZWw9XCJGdWxsIG5hbWVcIiByZXF1aXJlZD1cIjFcIiB3aWR0aD1cIjUwXCIgcGxhY2Vob2xkZXI9XCJKb2huIFNtaXRoXCIgdHlwZT1cIm5hbWVcIi9dXG5cbltjb250YWN0LWZpZWxkIGxhYmVsPVwiQ29tcGFueVwiIHdpZHRoPVwiNTBcIiBwbGFjZWhvbGRlcj1cIkNvbXBhbnkgbmFtZVwiIHR5cGU9XCJ0ZXh0XCIvXVxuXG5bY29udGFjdC1maWVsZCBsYWJlbD1cIkVtYWlsXCIgcmVxdWlyZWQ9XCIxXCIgd2lkdGg9XCI1MFwiIHBsYWNlaG9sZGVyPVwibmFtZUBjb21wYW55LmNvbVwiIHR5cGU9XCJlbWFpbFwiL11cblxuW2NvbnRhY3QtZmllbGQgbGFiZWw9XCJQaG9uZVwiIHdpZHRoPVwiNTBcIiBwbGFjZWhvbGRlcj1cIiszOSBcdTIwMjZcIiB0eXBlPVwidGVsZXBob25lXCIvXVxuXG5bY29udGFjdC1maWVsZCBsYWJlbD1cIk1lc3NhZ2VcIiByZXF1aXJlZD1cIjFcIiBwbGFjZWhvbGRlcj1cIldyaXRlIHlvdXIgcmVxdWVzdCBoZXJlXCIgdHlwZT1cInRleHRhcmVhXCIvXVxuXG5bY29udGFjdC1maWVsZCBjb25zZW50VHlwZT1cImV4cGxpY2l0XCIgZXhwbGljaXRDb25zZW50TWVzc2FnZT1cIiZsdDtzcGFuJmd0O0kgaGF2ZSByZWFkIHRoZSAmbHQ7YSBocmVmPSZxdW90Oy9lbi9wcml2YWN5LyZxdW90OyB0YXJnZXQ9JnF1b3Q7X2JsYW5rJnF1b3Q7IHJlbD0mcXVvdDtub3JlZmVycmVyIG5vb3BlbmVyJnF1b3Q7Jmd0O3ByaXZhY3kgcG9saWN5Jmx0Oy9hJmd0OyBhbmQgY29uc2VudCB0byB0aGUgcHJvY2Vzc2luZyBvZiBteSBwZXJzb25hbCBkYXRhLiAqJmx0Oy9zcGFuJmd0O1wiIHR5cGU9XCJjb25zZW50XCIgaW1wbGljaXRDb25zZW50TWVzc2FnZT1cIkJ5IHN1Ym1pdHRpbmcgeW91ciBpbmZvcm1hdGlvbiYjMDQ0OyB5b3UmIzAzOTtyZSBnaXZpbmcgdXMgcGVybWlzc2lvbiB0byBlbWFpbCB5b3UuIFlvdSBtYXkgdW5zdWJzY3JpYmUgYXQgYW55IHRpbWUuXCIgbGFiZWw9XCJDb25zZW50XCIvXVxuXG48ZGl2IGNsYXNzPVwid3AtYmxvY2stamV0cGFjay1idXR0b24gd3AtYmxvY2stYnV0dG9uXCIgc3R5bGU9XCJcIj48YnV0dG9uIGNsYXNzPVwid3AtYmxvY2stYnV0dG9uX19saW5rXCIgc3R5bGU9XCJcIiBkYXRhLWlkLWF0dHI9XCJwbGFjZWhvbGRlclwiIHR5cGU9XCJzdWJtaXRcIiBkYXRhLXdwLWNsYXNzLS1pcy1zdWJtaXR0aW5nPVwic3RhdGUuaXNTdWJtaXR0aW5nXCIgZGF0YS13cC1iaW5kLS1hcmlhLWRpc2FibGVkPVwic3RhdGUuaXNBcmlhRGlzYWJsZWRcIj5TZW5kIHJlcXVlc3Q8c3BhbiBjbGFzcz1cInNwaW5uZXJcIiBhcmlhLWhpZGRlbj1cInRydWVcIj48c3ZnIHdpZHRoPVwiMjRcIiBoZWlnaHQ9XCIyNFwiIHZpZXdCb3g9XCIwIDAgMjQgMjRcIiB4bWxucz1cImh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnXCI-PHBhdGggZD1cIk0xMiwxQTExLDExLDAsMSwwLDIzLDEyLDExLDExLDAsMCwwLDEyLDFabTAsMTlhOCw4LDAsMSwxLDgtOEE4LDgsMCwwLDEsMTIsMjBaXCIgb3BhY2l0eT1cIi4yNVwiLz48cGF0aCBkPVwiTTEwLjE0LDEuMTZhMTEsMTEsMCwwLDAtOSw4LjkyQTEuNTksMS41OSwwLDAsMCwyLjQ2LDEyLDEuNTIsMS41MiwwLDAsMCw0LjExLDEwLjdhOCw4LDAsMCwxLDYuNjYtNi42MUExLjQyLDEuNDIsMCwwLDAsMTIsMi42OWgwQTEuNTcsMS41NywwLDAsMCwxMC4xNCwxLjE2WlwiPjxhbmltYXRlVHJhbnNmb3JtIGF0dHJpYnV0ZU5hbWU9XCJ0cmFuc2Zvcm1cIiB0eXBlPVwicm90YXRlXCIgZHVyPVwiMC43NXNcIiB2YWx1ZXM9XCIwIDEyIDEyOzM2MCAxMiAxMlwiIHJlcGVhdENvdW50PVwiaW5kZWZpbml0ZVwiLz48L3BhdGg-PC9zdmc-PHNwYW4gY2xhc3M9XCJpcy12aXN1YWxseS1oaWRkZW5cIj5TdWJtaXR0aW5nIGZvcm08L3NwYW4-PC9zcGFuPjwvYnV0dG9uPjwvZGl2PjwvZGl2PlxuIiwiaGFzaCI6IjUzMGU1YTQ0NmQ2ZjZmOTFiNWI1YzUyMjQ4MGQ4YmYyYTRkMTJiNzUiLCJzb3VyY2UiOnsiZW50cnlfdGl0bGUiOiJDb250YWN0IiwiZW50cnlfcGFnZSI6MSwic291cmNlX2lkIjoxODMsInNvdXJjZV90eXBlIjoic2luZ2xlIiwicmVxdWVzdF91cmwiOiJodHRwOi8vdGFyZ2V0LmxvY2FsL2VuL2NvbnRhY3QifSwidmVyc2lvbiI6MiwiY2lwaGVyIjoiYWVzLTI1Ni1nY20ifQ.KR9Q29dCj_g7Hm5hlvfBEaH7OUEf1OaqLws9G57B82A' />
 <input type='hidden' name='jetpack_form_fill_duration' value='' />
 
 <div class="wp-block-jetpack-contact-form target-form is-layout-flex wp-container-jetpack-contact-form-is-layout-f46b86cf wp-block-jetpack-contact-form-is-layout-flex">
@@ -1961,40 +1988,5 @@ var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies"
 var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
 //# sourceURL=../../wp-includes/js/wp-emoji-loader.min.js
 </script>
-<script id="target-a11y-video">
-(function () {
-	var L = {"pause":"Pause the background video","play":"Play the background video"};
-	var ICON = {
-		pause: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="4" width="5" height="16"/><rect x="14" y="4" width="5" height="16"/></svg>',
-		play: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4l13 8-13 8z"/></svg>'
-	};
-	document.querySelectorAll('.wp-block-cover video.wp-block-cover__video-background').forEach(function (v) {
-		var cover = v.closest('.wp-block-cover');
-		if (!cover || cover.querySelector('.t-video-toggle')) { return; }
-		var b = document.createElement('button');
-		b.type = 'button';
-		b.className = 't-video-toggle';
-		function sync() {
-			var k = v.paused ? 'play' : 'pause';
-			b.innerHTML = ICON[k];
-			b.setAttribute('aria-label', L[k]);
-		}
-		b.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
-		v.addEventListener('play', sync);
-		v.addEventListener('pause', sync);
-		cover.appendChild(b);
-		sync();
-	});
-	// Jetpack scrive in inglese l'etichetta del pulsante Pausa dei caroselli, e la cambia a ogni clic.
-	var T = null;
-	if (T) {
-		document.querySelectorAll('.wp-block-jetpack-slideshow_button-pause').forEach(function (btn) {
-			function tr() { var l = btn.getAttribute('aria-label'); if (T[l]) { btn.setAttribute('aria-label', T[l]); } }
-			new MutationObserver(tr).observe(btn, { attributes: true, attributeFilter: ['aria-label'] });
-			tr();
-		});
-	}
-})();
-</script>
-		</body>
+</body>
 </html>

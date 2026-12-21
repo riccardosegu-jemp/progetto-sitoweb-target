@@ -749,6 +749,33 @@ a[href*="instagram.com/targetprato"] strong {
 	}
 }
 
+/* Hover dei pulsanti (21/12): al passaggio del mouse, o con il focus da tastiera, il fondo cambia leggermente tono.
+   I colori dei pulsanti sono scritti nei blocchi (stile in linea), per questo servono !important e i selettori sullo stile. */
+.wp-block-button__link, .cmplz-cookiebanner .cmplz-btn {
+	transition: background-color .2s ease, border-color .2s ease;
+}
+
+/* pulsanti scuri: un marrone appena più chiaro */
+.wp-block-button__link[style*="background-color:#2d2925"]:is(:hover, :focus-visible), .t-btns .t-dark .wp-block-button__link:is(:hover, :focus-visible), .target-form .wp-block-button__link:is(:hover, :focus-visible), .target-form button[type=submit]:is(:hover, :focus-visible), .cmplz-cookiebanner .cmplz-btn.cmplz-accept:is(:hover, :focus-visible) {
+	background-color: #4a433c !important;
+	border-color: #4a433c !important;
+}
+
+/* pulsanti chiari e solo bordo: un beige leggero */
+.wp-block-button__link[style*="background-color:#fbfaf7"]:is(:hover, :focus-visible), .t-btns :is(.t-light, .t-ghost) .wp-block-button__link:is(:hover, :focus-visible), .cmplz-cookiebanner .cmplz-btn:is(.cmplz-deny, .cmplz-view-preferences, .cmplz-save-preferences):is(:hover, :focus-visible) {
+	background-color: #ece6df !important;
+}
+
+/* "Collezioni" nell'header, sul beige: un beige più scuro */
+.wp-block-button__link[style*="background-color:#c5ad95"]:is(:hover, :focus-visible) {
+	background-color: #b39a81 !important;
+}
+
+/* bordo chiaro sulle foto ("Accedi alla collezione digitale"): velo chiaro */
+.wp-block-button__link[style*="border-color:#fbfaf7"]:is(:hover, :focus-visible) {
+	background-color: rgba(251,250,247,.2) !important;
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1328,7 +1355,7 @@ a[href*="instagram.com/targetprato"] strong {
 </style>
 <link rel='stylesheet' id='cmplz-banner-1-optin-css' href='../../wp-content/uploads/complianz/css/banner-1-optin.css' media='all' />
 <link rel="canonical" href="./" />
-<style id="target-a11y">h2[data-t-h3]{letter-spacing:-0.16px}.t-video-toggle{position:absolute;right:20px;bottom:20px;z-index:3;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(45,41,37,.8);color:#fbfaf7;cursor:pointer;display:flex;align-items:center;justify-content:center}.t-video-toggle:hover{background:#2d2925}.t-video-toggle:focus-visible{outline:3px solid #2d2925;outline-offset:3px;box-shadow:0 0 0 2px #fbfaf7}.t-video-toggle svg{width:18px;height:18px;fill:currentColor}.wp-block-jetpack-slideshow.t-slider .wp-block-jetpack-slideshow_button-pause{display:block!important;z-index:2;width:44px;height:44px;top:16px;inset-inline-end:16px;border-radius:50%;background-color:#fbfaf7;background-size:22px;opacity:1;box-shadow:0 1px 4px rgba(45,41,37,.35)}.wp-block-jetpack-slideshow.t-slider .wp-block-jetpack-slideshow_button-pause:focus-visible{outline:3px solid #2d2925;outline-offset:2px}</style><style id="target-i18n">.target-header>.t-lang{display:block;margin:0;font-family:var(--wp--preset--font-family--manrope);font-size:18px;font-weight:500;line-height:24px;color:#2d2925;white-space:nowrap}.t-lang a{color:inherit;text-decoration:none}.t-lang a:hover,.t-lang a:focus-visible{text-decoration:underline}.t-lang a[aria-current]{font-weight:800}.t-lang-sep{margin:0 6px;opacity:.7}</style>			<style>.cmplz-hidden {
+<style id="target-a11y">h2[data-t-h3]{letter-spacing:-0.16px}</style><style id="target-i18n">.target-header>.t-lang{display:block;margin:0;font-family:var(--wp--preset--font-family--manrope);font-size:18px;font-weight:500;line-height:24px;color:#2d2925;white-space:nowrap}.t-lang a{color:inherit;text-decoration:none}.t-lang a:hover,.t-lang a:focus-visible{text-decoration:underline}.t-lang a[aria-current]{font-weight:800}.t-lang-sep{margin:0 6px;opacity:.7}</style>			<style>.cmplz-hidden {
 					display: none !important;
 				}
 
@@ -1787,40 +1814,5 @@ var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies"
 var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,"wpEmojiSettingsSupports"),i=["flag","emoji"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\udec8")}}function l(e,t,n,r){let a;if(!(a=("undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0})))throw new Error("Unable to obtain a 2D context for the emoji support tests.");a.textBaseline="top",a.font="600 32px Arial";const o={};return e.forEach(e=>{o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if("object"==typeof t&&"number"==typeof t.timestamp&&(new Date).valueOf()<t.timestamp+604800&&"object"==typeof t.supportTests)return t.supportTests}catch(e){}return null}();if(e)t(e);else{if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&"function"==typeof URL.createObjectURL&&"undefined"!=typeof Blob)try{var n="postMessage("+l.toString()+"("+[JSON.stringify(i),u.toString(),p.toString(),f.toString()].join(",")+"));",r=new Blob([n],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,"flag"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))});
 //# sourceURL=../../wp-includes/js/wp-emoji-loader.min.js
 </script>
-<script id="target-a11y-video">
-(function () {
-	var L = {"pause":"Pause the background video","play":"Play the background video"};
-	var ICON = {
-		pause: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="4" width="5" height="16"/><rect x="14" y="4" width="5" height="16"/></svg>',
-		play: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4l13 8-13 8z"/></svg>'
-	};
-	document.querySelectorAll('.wp-block-cover video.wp-block-cover__video-background').forEach(function (v) {
-		var cover = v.closest('.wp-block-cover');
-		if (!cover || cover.querySelector('.t-video-toggle')) { return; }
-		var b = document.createElement('button');
-		b.type = 'button';
-		b.className = 't-video-toggle';
-		function sync() {
-			var k = v.paused ? 'play' : 'pause';
-			b.innerHTML = ICON[k];
-			b.setAttribute('aria-label', L[k]);
-		}
-		b.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
-		v.addEventListener('play', sync);
-		v.addEventListener('pause', sync);
-		cover.appendChild(b);
-		sync();
-	});
-	// Jetpack scrive in inglese l'etichetta del pulsante Pausa dei caroselli, e la cambia a ogni clic.
-	var T = null;
-	if (T) {
-		document.querySelectorAll('.wp-block-jetpack-slideshow_button-pause').forEach(function (btn) {
-			function tr() { var l = btn.getAttribute('aria-label'); if (T[l]) { btn.setAttribute('aria-label', T[l]); } }
-			new MutationObserver(tr).observe(btn, { attributes: true, attributeFilter: ['aria-label'] });
-			tr();
-		});
-	}
-})();
-</script>
-		</body>
+</body>
 </html>
