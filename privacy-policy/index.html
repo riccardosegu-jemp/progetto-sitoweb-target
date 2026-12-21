@@ -88,6 +88,13 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 	}
 }
 
+/* header desktop: il selettore IT / EN non occupa una colonna intera, cosi pulsanti e lingua restano ancorati a destra */
+@media (min-width: 1101px) {
+	.target-header > .t-lang {
+		flex: 0 0 auto;
+	}
+}
+
 .target-nav {
 	justify-content: center;
 	display: flex;
