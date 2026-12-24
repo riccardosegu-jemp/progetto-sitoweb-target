@@ -797,6 +797,33 @@ a[href*="instagram.com/targetprato"] strong {
 	max-height: 354px;
 }
 
+/* header fisso (24/12): resta in alto mentre si scorre, su tutte le pagine e a tutte le larghezze.
+   sticky e non fixed: occupa il suo spazio, quindi il contenuto non finisce sotto l'header.
+   Con la barra di amministrazione (solo chi è collegato) si ferma sotto la barra.
+   Solo locale e sito statico: WordPress.com toglie la proprietà position. */
+header.wp-block-template-part {
+	position: sticky;
+	top: var(--wp-admin--admin-bar--height, 0px);
+	z-index: 1000;
+}
+
+@media (max-width: 600px) {
+	body.admin-bar header.wp-block-template-part {
+		top: 0;
+	}
+}
+
+/* i link interni (es. indice della Cookie Policy) non finiscono nascosti sotto l'header */
+html {
+	scroll-padding-top: 140px;
+}
+
+@media (max-width: 1100px) {
+	html {
+		scroll-padding-top: 110px;
+	}
+}
+
 
 /* ===== Responsive: header mobile (hamburger) ===== */
 .t-mnav, .t-lang {
@@ -1482,7 +1509,7 @@ a[href*="instagram.com/targetprato"] strong {
 59100 Prato (PO)</span><br>
                       <span class="cmplz-contact-country">Italy</span><br>
                       <span class="cmplz-contact-domain">Website: <a href="https://www.targetprato.it">https://www.targetprato.it</a></span><br>
-                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">i&#110;f&#111;@<span class="cmplz-fmail-domain">e&#120;.com</span>&#116;a&#114;&#103;&#101;t&#112;ra&#116;&#111;&#46;&#105;&#116;</span></span><br>
+                      <span class="cmplz-contact-email">Email: <span class="cmplz-obfuscate">&#105;&#110;&#102;o@<span class="cmplz-fmail-domain">&#101;&#120;&#46;&#99;&#111;m</span>targ&#101;t&#112;&#114;a&#116;&#111;&#46;i&#116;</span></span><br>
                     <span class="cmplz-contact-telephone">Phone number: +39 0574 38034</span></p></div></div>
 </div></main>
 
