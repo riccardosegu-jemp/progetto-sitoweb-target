@@ -152,15 +152,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	padding-right: 76px !important;
 }
 
-.t-hero {
-	min-height: 700px;
-	margin-block: 0 !important;
-}
-
-.t-ph {
-	background: #ecebe8;
-}
-
 .t-cta {
 	background: #f4f0ea;
 }
@@ -274,21 +265,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	font-size: 14px;
 	font-weight: 700;
 	letter-spacing: 1.12px;
-}
-
-.t-count {
-	font-family: var(--wp--preset--font-family--mona-sans);
-	font-size: 14px;
-	opacity: .6;
-	margin-left: 16px;
-}
-
-.t-div {
-	border: 0 !important;
-	border-top: 1px solid #65625d !important;
-	opacity: 1;
-	width: 100% !important;
-	max-width: none !important;
 }
 
 .t-card {
@@ -466,15 +442,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 .t-slider .swiper-pagination-bullet-active {
 	opacity: 1 !important;
 	width: 44px !important;
-}
-
-.t-filters strong {
-	text-decoration: underline;
-}
-
-.t-filters span {
-	opacity: .6;
-	margin-left: 24px;
 }
 
 .t-rowhead {
@@ -736,6 +703,57 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	border: 2px solid currentColor;
 	border-radius: 6px;
 	background: radial-gradient(circle at 76% 24%, currentColor 0 1.2px, transparent 1.6px), radial-gradient(circle at 50% 50%, transparent 0 3.2px, currentColor 3.6px 5.4px, transparent 5.8px);
+}
+
+/* instagram home, feed Smash Balloon (instagram-feed-setup.php): stessa resa della griglia fissa qui sopra */
+#sb_instagram.sbi {
+	margin-top: 40px !important;
+	padding-bottom: 0 !important;
+}
+
+#sb_instagram.sbi #sbi_images {
+	padding: 0;
+}
+
+#sb_instagram.sbi .sbi_photo {
+	overflow: hidden;
+}
+
+#sb_instagram.sbi .sbi_photo img {
+	transition: filter .3s ease, transform .5s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover img, #sb_instagram.sbi .sbi_photo:focus-visible img {
+	filter: brightness(.6);
+	transform: scale(1.03);
+}
+
+#sb_instagram.sbi .sbi_photo::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 3;
+	margin: auto;
+	width: 44px;
+	height: 44px;
+	box-sizing: border-box;
+	border: 3px solid #fbfaf7;
+	border-radius: 13px;
+	background: radial-gradient(circle at 75% 25%, #fbfaf7 0 2.2px, transparent 2.8px), radial-gradient(circle at 50% 50%, transparent 0 7px, #fbfaf7 7.5px 10.5px, transparent 11px);
+	opacity: 0;
+	transition: opacity .3s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover::after, #sb_instagram.sbi .sbi_photo:focus-visible::after {
+	opacity: 1;
+}
+
+#sb_instagram.sbi .sbi_photo .sbi_playbtn {
+	transition: opacity .3s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover .sbi_playbtn, #sb_instagram.sbi .sbi_photo:focus-visible .sbi_playbtn {
+	opacity: 0;
 }
 
 /* instagram home: @targetprato in grassetto (il paragrafo e light 300, strong da solo arriva a 400) */
@@ -1154,7 +1172,7 @@ html {
 	}
 
 	/* covers / heroes */
-	.wp-block-post-content .wp-block-cover[style*="min-height:700px"], .t-hero {
+	.wp-block-post-content .wp-block-cover[style*="min-height:700px"] {
 		min-height: 332px !important;
 	}
 
@@ -1218,10 +1236,6 @@ html {
 		padding: 0;
 	}
 
-	.t-filters span {
-		margin-left: 16px;
-	}
-
 	.t-card {
 		padding: 0 !important;
 	}
@@ -1232,10 +1246,6 @@ html {
 
 	.t-g0 {
 		gap: 40px !important;
-	}
-
-	.wp-block-post-content .wp-block-group.t-ph[style*="min-height:450px"] {
-		min-height: 250px !important;
 	}
 
 	/* contatti */
@@ -1353,6 +1363,14 @@ html {
 	.t-policy h3 {
 		font-size: 20px;
 		margin-top: 32px;
+	}
+}
+
+/* Banner tra 1024 e 1279 px: i pulsanti da 250 px (Complianz) spingevano il testo fuori dal riquadro. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+	.cmplz-cookiebanner .cmplz-buttons .cmplz-btn {
+		min-width: 170px !important;
+		white-space: normal !important;
 	}
 }
 
@@ -1727,7 +1745,7 @@ html {
 var sbiajaxurl = "../../wp-admin/admin-ajax.php";
 </script>
 <script id="cmplz-cookiebanner-js-extra">
-var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"15","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"../../wp-json/complianz/v1/","locale":"lang=en&locale=en_GB","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"8","cookie_path":"/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"../../wp-content/uploads/complianz/css/banner-1-optin.css?v=15","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"../../en/cookie-policy-eu/"},"privacy-statement":{"title":"Privacy Policy","url":"../../en/privacy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"16","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"../../wp-json/complianz/v1/","locale":"lang=en&locale=en_GB","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"8","cookie_path":"/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"../../wp-content/uploads/complianz/css/banner-1-optin.css?v=16","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"../../en/cookie-policy-eu/"},"privacy-statement":{"title":"Privacy Policy","url":"../../en/privacy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
 //# sourceURL=cmplz-cookiebanner-js-extra
 </script>
 <script defer id="cmplz-cookiebanner-js" src="../../wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js"></script>

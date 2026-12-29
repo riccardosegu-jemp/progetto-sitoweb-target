@@ -158,15 +158,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	padding-right: 76px !important;
 }
 
-.t-hero {
-	min-height: 700px;
-	margin-block: 0 !important;
-}
-
-.t-ph {
-	background: #ecebe8;
-}
-
 .t-cta {
 	background: #f4f0ea;
 }
@@ -280,21 +271,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	font-size: 14px;
 	font-weight: 700;
 	letter-spacing: 1.12px;
-}
-
-.t-count {
-	font-family: var(--wp--preset--font-family--mona-sans);
-	font-size: 14px;
-	opacity: .6;
-	margin-left: 16px;
-}
-
-.t-div {
-	border: 0 !important;
-	border-top: 1px solid #65625d !important;
-	opacity: 1;
-	width: 100% !important;
-	max-width: none !important;
 }
 
 .t-card {
@@ -472,15 +448,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 .t-slider .swiper-pagination-bullet-active {
 	opacity: 1 !important;
 	width: 44px !important;
-}
-
-.t-filters strong {
-	text-decoration: underline;
-}
-
-.t-filters span {
-	opacity: .6;
-	margin-left: 24px;
 }
 
 .t-rowhead {
@@ -742,6 +709,57 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	border: 2px solid currentColor;
 	border-radius: 6px;
 	background: radial-gradient(circle at 76% 24%, currentColor 0 1.2px, transparent 1.6px), radial-gradient(circle at 50% 50%, transparent 0 3.2px, currentColor 3.6px 5.4px, transparent 5.8px);
+}
+
+/* instagram home, feed Smash Balloon (instagram-feed-setup.php): stessa resa della griglia fissa qui sopra */
+#sb_instagram.sbi {
+	margin-top: 40px !important;
+	padding-bottom: 0 !important;
+}
+
+#sb_instagram.sbi #sbi_images {
+	padding: 0;
+}
+
+#sb_instagram.sbi .sbi_photo {
+	overflow: hidden;
+}
+
+#sb_instagram.sbi .sbi_photo img {
+	transition: filter .3s ease, transform .5s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover img, #sb_instagram.sbi .sbi_photo:focus-visible img {
+	filter: brightness(.6);
+	transform: scale(1.03);
+}
+
+#sb_instagram.sbi .sbi_photo::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 3;
+	margin: auto;
+	width: 44px;
+	height: 44px;
+	box-sizing: border-box;
+	border: 3px solid #fbfaf7;
+	border-radius: 13px;
+	background: radial-gradient(circle at 75% 25%, #fbfaf7 0 2.2px, transparent 2.8px), radial-gradient(circle at 50% 50%, transparent 0 7px, #fbfaf7 7.5px 10.5px, transparent 11px);
+	opacity: 0;
+	transition: opacity .3s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover::after, #sb_instagram.sbi .sbi_photo:focus-visible::after {
+	opacity: 1;
+}
+
+#sb_instagram.sbi .sbi_photo .sbi_playbtn {
+	transition: opacity .3s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover .sbi_playbtn, #sb_instagram.sbi .sbi_photo:focus-visible .sbi_playbtn {
+	opacity: 0;
 }
 
 /* instagram home: @targetprato in grassetto (il paragrafo e light 300, strong da solo arriva a 400) */
@@ -1160,7 +1178,7 @@ html {
 	}
 
 	/* covers / heroes */
-	.wp-block-post-content .wp-block-cover[style*="min-height:700px"], .t-hero {
+	.wp-block-post-content .wp-block-cover[style*="min-height:700px"] {
 		min-height: 332px !important;
 	}
 
@@ -1224,10 +1242,6 @@ html {
 		padding: 0;
 	}
 
-	.t-filters span {
-		margin-left: 16px;
-	}
-
 	.t-card {
 		padding: 0 !important;
 	}
@@ -1238,10 +1252,6 @@ html {
 
 	.t-g0 {
 		gap: 40px !important;
-	}
-
-	.wp-block-post-content .wp-block-group.t-ph[style*="min-height:450px"] {
-		min-height: 250px !important;
 	}
 
 	/* contatti */
@@ -1362,6 +1372,14 @@ html {
 	}
 }
 
+/* Banner tra 1024 e 1279 px: i pulsanti da 250 px (Complianz) spingevano il testo fuori dal riquadro. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+	.cmplz-cookiebanner .cmplz-buttons .cmplz-btn {
+		min-width: 170px !important;
+		white-space: normal !important;
+	}
+}
+
 :root :where(.wp-block-button .wp-block-button__link){border-radius: 10px;border-color: var(--wp--preset--color--contrast);border-width: 1px;border-style: solid;font-family: var(--wp--preset--font-family--manrope);font-size: var(--wp--preset--font-size--small);font-weight: 600;letter-spacing: 0rem;padding-top: var(--wp--preset--spacing--30);padding-right: var(--wp--preset--spacing--40);padding-bottom: var(--wp--preset--spacing--30);padding-left: var(--wp--preset--spacing--40);}
 :root :where(.wp-block-button .wp-block-button__link:focus){border-width: 1px;border-style: dotted;}
 :root :where(.wp-block-buttons-is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.wp-block-buttons-is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-flow) > *{margin-block-start: var(--wp--preset--spacing--30);margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > *{margin-block-start: var(--wp--preset--spacing--30);margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-flex){gap: var(--wp--preset--spacing--30);}:root :where(.wp-block-buttons-is-layout-grid){gap: var(--wp--preset--spacing--30);}
@@ -1376,6 +1394,8 @@ html {
 :root :where(.wp-block-social-links.is-style-logos-only--1){}:root :where(.wp-block-social-links.is-style-logos-only--1 li.wp-social-link){color: currentcolor;}
 /*# sourceURL=block-style-variation-styles-inline-css */
 </style>
+<link rel='stylesheet' id='sbi-tokens-local-css' href='../wp-content/plugins/instagram-feed/assets/tokens/sb-tokens-local.css' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='../wp-content/plugins/instagram-feed/css/sbi-styles.min.css' media='all' />
 <style id="core-block-supports-inline-css">
 .wp-elements-1 a:where(:not(.wp-element-button)){color:#2d2925;}.wp-container-core-buttons-is-layout-d28562bb{gap:13px;}.wp-container-core-group-is-layout-7aaba01a{flex-wrap:nowrap;justify-content:space-between;align-items:center;}.wp-container-core-buttons-is-layout-c0bc9f7e{justify-content:center;}.wp-container-core-group-is-layout-06c1f37b{gap:60px;flex-direction:column;align-items:center;}.wp-container-core-buttons-is-layout-43656897{gap:40px;}.wp-container-core-group-is-layout-f30db855 > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-f30db855 > * + *{margin-block-start:100px;margin-block-end:0;}.wp-container-core-group-is-layout-1fff0298{gap:24px;flex-direction:column;align-items:flex-start;}.wp-container-core-group-is-layout-b2cbce7c{flex-wrap:nowrap;gap:24px;justify-content:space-between;align-items:flex-end;}.wp-container-core-columns-is-layout-f4666c90{flex-wrap:nowrap;gap:var(--wp--preset--spacing--40) 0;}.wp-container-core-group-is-layout-b1bb1e89 > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-b1bb1e89 > * + *{margin-block-start:24px;margin-block-end:0;}.wp-container-core-group-is-layout-67c66a66 > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-67c66a66 > * + *{margin-block-start:40px;margin-block-end:0;}.wp-container-core-group-is-layout-d232bca5 > .alignfull{margin-right:calc(0px * -1);margin-left:calc(0px * -1);}.wp-elements-2 a:where(:not(.wp-element-button)){color:#2d2925;}.wp-container-content-952a95ca{flex-basis:265px;}.wp-container-core-group-is-layout-72287d7c{gap:16px;flex-direction:column;align-items:flex-start;}.wp-elements-3 a:where(:not(.wp-element-button)){color:#2d2925;}.wp-elements-4 a:where(:not(.wp-element-button)){color:#2d2925;}.wp-container-core-social-links-is-layout-751a3b06{gap:var(--wp--preset--spacing--30) 12px;}.wp-container-core-group-is-layout-79afc781{flex-wrap:nowrap;gap:100px;align-items:flex-start;}.wp-container-core-group-is-layout-45c9dc67{flex-wrap:nowrap;gap:40px;justify-content:space-between;align-items:center;}.wp-container-core-group-is-layout-294a2da7 > *{margin-block-start:0;margin-block-end:0;}.wp-container-core-group-is-layout-294a2da7 > * + *{margin-block-start:40px;margin-block-end:0;}
 /*# sourceURL=core-block-supports-inline-css */
@@ -1391,6 +1411,8 @@ html {
 /*# sourceURL=../wp-content/themes/ipsum/style.min.css */
 </style>
 <link rel='stylesheet' id='cmplz-banner-1-optin-css' href='../wp-content/uploads/complianz/css/banner-1-optin.css' media='all' />
+<script id="jquery-core-js" src="../wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="../wp-includes/js/jquery/jquery-migrate.min.js"></script>
 <link rel="canonical" href="https://riccardosegu-jemp.github.io/progetto-sitoweb-target/en/" />
 <style id="target-a11y">h2[data-t-h3]{letter-spacing:-0.16px}</style><style id="target-i18n">.target-header>.t-lang{display:block;margin:0;font-family:var(--wp--preset--font-family--manrope);font-size:18px;font-weight:500;line-height:24px;color:#2d2925;white-space:nowrap}.t-lang a{color:inherit;text-decoration:none}.t-lang a:hover,.t-lang a:focus-visible{text-decoration:underline}.t-lang a[aria-current]{font-weight:800}.t-lang-sep{margin:0 6px;opacity:.7}</style>			<style>.cmplz-hidden {
 					display: none !important;
@@ -1631,7 +1653,52 @@ html {
 
 
 
-<div class="wp-block-jetpack-instagram-gallery__grid wp-block-jetpack-instagram-gallery__grid-columns-3 is-stacked-on-mobile"><a class="wp-block-jetpack-instagram-gallery__grid-post" href="https://www.instagram.com/p/DYrJzErMwmR/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="The new FW28 collection coming! #fw28 #collection #knittedfabric #raschelfabric" src="../wp-content/uploads/2026/12/instagram-provvisorio-fw28.jpg" loading="lazy" /></a><a class="wp-block-jetpack-instagram-gallery__grid-post t-ig-reel" href="https://www.instagram.com/reel/DYW1nwUseh_/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="Pink checked knitted fabric, Target reel" src="../wp-content/uploads/2026/12/instagram-provvisorio-reel-rosa.jpg" loading="lazy" /></a><a class="wp-block-jetpack-instagram-gallery__grid-post t-ig-reel" href="https://www.instagram.com/reel/DYUIZUFMuyS/" rel="noopener noreferrer" target="_blank"><img decoding="async" alt="Après Ski jacquard fabric with skiers and fir trees, Target reel" src="../wp-content/uploads/2026/12/instagram-provvisorio-reel-apres-ski.jpg" loading="lazy" /></a></div>
+<div id="sb_instagram" role="region" aria-label="Instagram feed"  class="sbi sbi_mob_col_1 sbi_tab_col_3 sbi_col_3 sbi_width_resp" style="padding-bottom: 10px;"	 data-feedid="*2"  data-res="full" data-cols="3" data-colsmobile="1" data-colstablet="3" data-num="3" data-nummobile="3" data-item-padding="5"	 data-shortcode-atts="{&quot;feed&quot;:&quot;2&quot;}"  data-postid="178" data-locatornonce="dc1daf125c366c4ed99226adcad007588e9f65dbac0991070682b97ae2f46727" data-imageaspectratio="1:1" data-sbi-flags="favorLocal,gdpr">
+	
+	<div id="sbi_images" role="list"  style="gap: 10px;">
+		<div class="sbi_item sbi_type_image sbi_new sbi_transition" role="listitem"
+	id="sbi_17900000000000001" data-date="1796292000">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/p/DYrJzErMwmR/" target="_blank" rel="noopener nofollow"
+			data-full-res="../wp-content/uploads/2026/12/instagram-provvisorio-fw28.jpg"
+			data-img-src-set="{&quot;d&quot;:&quot;..\/wp-content\/uploads\/2026\/12\/instagram-provvisorio-fw28.jpg&quot;,&quot;150&quot;:&quot;..\/wp-content\/uploads\/2026\/12\/instagram-provvisorio-fw28.jpg&quot;,&quot;320&quot;:&quot;..\/wp-content\/uploads\/sb-instagram-feed-images\/instagram-provvisorio-fw28low.jpg&quot;,&quot;640&quot;:&quot;..\/wp-content\/uploads\/sb-instagram-feed-images\/instagram-provvisorio-fw28full.jpg&quot;}">
+			<span class="sbi-screenreader">The new FW28 collection coming! #fw28 #collection</span>
+									<img decoding="async" src="../wp-content/plugins/instagram-feed/img/placeholder.png" alt="The new FW28 collection coming! #fw28 #collection #knittedfabric #raschelfabric" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_video sbi_new sbi_transition" role="listitem"
+	id="sbi_17900000000000002" data-date="1796205600">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/reel/DYW1nwUseh_/" target="_blank" rel="noopener nofollow"
+			data-full-res="../wp-content/uploads/2026/12/instagram-provvisorio-reel-rosa.jpg"
+			data-img-src-set="{&quot;d&quot;:&quot;..\/wp-content\/uploads\/2026\/12\/instagram-provvisorio-reel-rosa.jpg&quot;,&quot;150&quot;:&quot;..\/wp-content\/uploads\/2026\/12\/instagram-provvisorio-reel-rosa.jpg&quot;,&quot;320&quot;:&quot;..\/wp-content\/uploads\/sb-instagram-feed-images\/instagram-provvisorio-reel-rosalow.jpg&quot;,&quot;640&quot;:&quot;..\/wp-content\/uploads\/sb-instagram-feed-images\/instagram-provvisorio-reel-rosafull.jpg&quot;}">
+			<span class="sbi-screenreader">Tessuto a maglia rosa a scacchi</span>
+						<svg style="color: rgba(255,255,255,1)" class="svg-inline--fa fa-play fa-w-14 sbi_playbtn" aria-label="Play" aria-hidden="true" data-fa-processed="" data-prefix="fa" data-icon="play" role="presentation" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M424.4 214.7L72.4 6.6C43.8-10.3 0 6.1 0 47.9V464c0 37.5 40.7 60.1 72.4 41.3l352-208c31.4-18.5 31.5-64.1 0-82.6z"></path></svg>			<img decoding="async" src="../wp-content/plugins/instagram-feed/img/placeholder.png" alt="Tessuto a maglia rosa a scacchi" aria-hidden="true">
+		</a>
+	</div>
+</div><div class="sbi_item sbi_type_video sbi_new sbi_transition" role="listitem"
+	id="sbi_17900000000000003" data-date="1796119200">
+	<div class="sbi_photo_wrap">
+		<a class="sbi_photo" href="https://www.instagram.com/reel/DYUIZUFMuyS/" target="_blank" rel="noopener nofollow"
+			data-full-res="../wp-content/uploads/2026/12/instagram-provvisorio-reel-apres-ski.jpg"
+			data-img-src-set="{&quot;d&quot;:&quot;..\/wp-content\/uploads\/2026\/12\/instagram-provvisorio-reel-apres-ski.jpg&quot;,&quot;150&quot;:&quot;..\/wp-content\/uploads\/2026\/12\/instagram-provvisorio-reel-apres-ski.jpg&quot;,&quot;320&quot;:&quot;..\/wp-content\/uploads\/sb-instagram-feed-images\/instagram-provvisorio-reel-apres-skilow.jpg&quot;,&quot;640&quot;:&quot;..\/wp-content\/uploads\/sb-instagram-feed-images\/instagram-provvisorio-reel-apres-skifull.jpg&quot;}">
+			<span class="sbi-screenreader">Tessuto jacquard Après Ski</span>
+						<svg style="color: rgba(255,255,255,1)" class="svg-inline--fa fa-play fa-w-14 sbi_playbtn" aria-label="Play" aria-hidden="true" data-fa-processed="" data-prefix="fa" data-icon="play" role="presentation" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M424.4 214.7L72.4 6.6C43.8-10.3 0 6.1 0 47.9V464c0 37.5 40.7 60.1 72.4 41.3l352-208c31.4-18.5 31.5-64.1 0-82.6z"></path></svg>			<img decoding="async" src="../wp-content/plugins/instagram-feed/img/placeholder.png" alt="Tessuto jacquard Après Ski" aria-hidden="true">
+		</a>
+	</div>
+</div>	</div>
+
+	<div id="sbi_load" >
+
+	<div class="sbi-screenreader" aria-live="polite" aria-atomic="true" data-sbi-feed-status></div>
+
+	
+	
+</div>
+		<span class="sbi_resized_image_data" data-feed-id="*2"
+		  data-resized="{&quot;17900000000000001&quot;:{&quot;id&quot;:&quot;instagram-provvisorio-fw28&quot;,&quot;ratio&quot;:&quot;1.00&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.jpg&quot;},&quot;17900000000000002&quot;:{&quot;id&quot;:&quot;instagram-provvisorio-reel-rosa&quot;,&quot;ratio&quot;:&quot;1.00&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.jpg&quot;},&quot;17900000000000003&quot;:{&quot;id&quot;:&quot;instagram-provvisorio-reel-apres-ski&quot;,&quot;ratio&quot;:&quot;1.00&quot;,&quot;sizes&quot;:{&quot;full&quot;:640,&quot;low&quot;:320,&quot;thumb&quot;:150},&quot;extension&quot;:&quot;.jpg&quot;}}">
+	</span>
+	</div>
 
 
 </div>
@@ -1853,8 +1920,13 @@ html {
 <script type="text/javascript">
 var sbiajaxurl = "../wp-admin/admin-ajax.php";
 </script>
+<script id="sbi_scripts-js-extra">
+var sb_instagram_js_options = {"font_method":"svg","resized_url":"../wp-content/uploads/sb-instagram-feed-images/","placeholder":"../wp-content/plugins/instagram-feed/img/placeholder.png","ajax_url":"../wp-admin/admin-ajax.php"};
+//# sourceURL=sbi_scripts-js-extra
+</script>
+<script id="sbi_scripts-js" src="../wp-content/plugins/instagram-feed/js/sbi-scripts.min.js"></script>
 <script id="cmplz-cookiebanner-js-extra">
-var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"15","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"../wp-json/complianz/v1/","locale":"lang=en&locale=en_GB","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"8","cookie_path":"/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"../wp-content/uploads/complianz/css/banner-1-optin.css?v=15","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"../en/cookie-policy-eu/"},"privacy-statement":{"title":"Privacy Policy","url":"../en/privacy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"16","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"../wp-json/complianz/v1/","locale":"lang=en&locale=en_GB","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"8","cookie_path":"/","categories":{"statistics":"statistics","marketing":"marketing"},"tcf_active":"","placeholdertext":"Click to accept {category} cookies and enable this content","css_file":"../wp-content/uploads/complianz/css/banner-1-optin.css?v=16","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"../en/cookie-policy-eu/"},"privacy-statement":{"title":"Privacy Policy","url":"../en/privacy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Click to accept {category} cookies and enable this content","iapi_nav":"fallback","is_cookiepolicy_page":""};
 //# sourceURL=cmplz-cookiebanner-js-extra
 </script>
 <script defer id="cmplz-cookiebanner-js" src="../wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js"></script>

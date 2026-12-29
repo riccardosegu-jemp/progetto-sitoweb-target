@@ -162,15 +162,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	padding-right: 76px !important;
 }
 
-.t-hero {
-	min-height: 700px;
-	margin-block: 0 !important;
-}
-
-.t-ph {
-	background: #ecebe8;
-}
-
 .t-cta {
 	background: #f4f0ea;
 }
@@ -284,21 +275,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	font-size: 14px;
 	font-weight: 700;
 	letter-spacing: 1.12px;
-}
-
-.t-count {
-	font-family: var(--wp--preset--font-family--mona-sans);
-	font-size: 14px;
-	opacity: .6;
-	margin-left: 16px;
-}
-
-.t-div {
-	border: 0 !important;
-	border-top: 1px solid #65625d !important;
-	opacity: 1;
-	width: 100% !important;
-	max-width: none !important;
 }
 
 .t-card {
@@ -476,15 +452,6 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 .t-slider .swiper-pagination-bullet-active {
 	opacity: 1 !important;
 	width: 44px !important;
-}
-
-.t-filters strong {
-	text-decoration: underline;
-}
-
-.t-filters span {
-	opacity: .6;
-	margin-left: 24px;
 }
 
 .t-rowhead {
@@ -746,6 +713,57 @@ footer .wp-block-group.is-layout-flex > .wp-block-group {
 	border: 2px solid currentColor;
 	border-radius: 6px;
 	background: radial-gradient(circle at 76% 24%, currentColor 0 1.2px, transparent 1.6px), radial-gradient(circle at 50% 50%, transparent 0 3.2px, currentColor 3.6px 5.4px, transparent 5.8px);
+}
+
+/* instagram home, feed Smash Balloon (instagram-feed-setup.php): stessa resa della griglia fissa qui sopra */
+#sb_instagram.sbi {
+	margin-top: 40px !important;
+	padding-bottom: 0 !important;
+}
+
+#sb_instagram.sbi #sbi_images {
+	padding: 0;
+}
+
+#sb_instagram.sbi .sbi_photo {
+	overflow: hidden;
+}
+
+#sb_instagram.sbi .sbi_photo img {
+	transition: filter .3s ease, transform .5s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover img, #sb_instagram.sbi .sbi_photo:focus-visible img {
+	filter: brightness(.6);
+	transform: scale(1.03);
+}
+
+#sb_instagram.sbi .sbi_photo::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 3;
+	margin: auto;
+	width: 44px;
+	height: 44px;
+	box-sizing: border-box;
+	border: 3px solid #fbfaf7;
+	border-radius: 13px;
+	background: radial-gradient(circle at 75% 25%, #fbfaf7 0 2.2px, transparent 2.8px), radial-gradient(circle at 50% 50%, transparent 0 7px, #fbfaf7 7.5px 10.5px, transparent 11px);
+	opacity: 0;
+	transition: opacity .3s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover::after, #sb_instagram.sbi .sbi_photo:focus-visible::after {
+	opacity: 1;
+}
+
+#sb_instagram.sbi .sbi_photo .sbi_playbtn {
+	transition: opacity .3s ease;
+}
+
+#sb_instagram.sbi .sbi_photo:hover .sbi_playbtn, #sb_instagram.sbi .sbi_photo:focus-visible .sbi_playbtn {
+	opacity: 0;
 }
 
 /* instagram home: @targetprato in grassetto (il paragrafo e light 300, strong da solo arriva a 400) */
@@ -1164,7 +1182,7 @@ html {
 	}
 
 	/* covers / heroes */
-	.wp-block-post-content .wp-block-cover[style*="min-height:700px"], .t-hero {
+	.wp-block-post-content .wp-block-cover[style*="min-height:700px"] {
 		min-height: 332px !important;
 	}
 
@@ -1228,10 +1246,6 @@ html {
 		padding: 0;
 	}
 
-	.t-filters span {
-		margin-left: 16px;
-	}
-
 	.t-card {
 		padding: 0 !important;
 	}
@@ -1242,10 +1256,6 @@ html {
 
 	.t-g0 {
 		gap: 40px !important;
-	}
-
-	.wp-block-post-content .wp-block-group.t-ph[style*="min-height:450px"] {
-		min-height: 250px !important;
 	}
 
 	/* contatti */
@@ -1366,6 +1376,14 @@ html {
 	}
 }
 
+/* Banner tra 1024 e 1279 px: i pulsanti da 250 px (Complianz) spingevano il testo fuori dal riquadro. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+	.cmplz-cookiebanner .cmplz-buttons .cmplz-btn {
+		min-width: 170px !important;
+		white-space: normal !important;
+	}
+}
+
 :root :where(.wp-block-button .wp-block-button__link){border-radius: 10px;border-color: var(--wp--preset--color--contrast);border-width: 1px;border-style: solid;font-family: var(--wp--preset--font-family--manrope);font-size: var(--wp--preset--font-size--small);font-weight: 600;letter-spacing: 0rem;padding-top: var(--wp--preset--spacing--30);padding-right: var(--wp--preset--spacing--40);padding-bottom: var(--wp--preset--spacing--30);padding-left: var(--wp--preset--spacing--40);}
 :root :where(.wp-block-button .wp-block-button__link:focus){border-width: 1px;border-style: dotted;}
 :root :where(.wp-block-buttons-is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.wp-block-buttons-is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-flow) > *{margin-block-start: var(--wp--preset--spacing--30);margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-constrained) > *{margin-block-start: var(--wp--preset--spacing--30);margin-block-end: 0;}:root :where(.wp-block-buttons-is-layout-flex){gap: var(--wp--preset--spacing--30);}:root :where(.wp-block-buttons-is-layout-grid){gap: var(--wp--preset--spacing--30);}
@@ -1481,11 +1499,11 @@ html {
 <div data-test='contact-form'
 			id='contact-form-50'
 			class='jetpack-contact-form-container '
-			data-wp-interactive='jetpack/form' data-wp-context='{"formId":"50","formHash":"02dcdcac9202543cc7921d28657fe11ca756660f","showErrors":false,"errors":&#x5b;&#x5d;,"fields":&#x5b;&#x5d;,"isMultiStep":false,"useAjax":true,"submissionData":null,"formattedSubmissionData":&#x5b;&#x5d;,"submissionSuccess":false,"submissionError":null,"elementId":"jp-form-02dcdcac9202543cc7921d28657fe11ca756660f","isSingleInputForm":false,"isForcedHorizontal":false,"conditionalLogic":&#x5b;&#x5d;}'
+			data-wp-interactive='jetpack/form' data-wp-context='{"formId":"50","formHash":"7421071e343adb018cda7dada00ad4143c271976","showErrors":false,"errors":&#x5b;&#x5d;,"fields":&#x5b;&#x5d;,"isMultiStep":false,"useAjax":true,"submissionData":null,"formattedSubmissionData":&#x5b;&#x5d;,"submissionSuccess":false,"submissionError":null,"elementId":"jp-form-7421071e343adb018cda7dada00ad4143c271976","isSingleInputForm":false,"isForcedHorizontal":false,"conditionalLogic":&#x5b;&#x5d;}'
 			data-wp-on--focusin="actions.trackFirstInteraction"
 			data-wp-watch--scroll-to-wrapper="callbacks.scrollToWrapper"
 		>
-<div class="contact-form-submission contact-form-ajax-submission" data-wp-bind--aria-hidden="state.isSuccessMessageAriaHidden" data-wp-class--submission-success="context.submissionSuccess" id="contact-form-success-02dcdcac9202543cc7921d28657fe11ca756660f" tabindex="-1" aria-labelledby="contact-form-success-header-02dcdcac9202543cc7921d28657fe11ca756660f"><p class="go-back-message"><a class="link" role="button" tabindex="0" data-wp-on--click="actions.goBack" href="./">← Precedente</a></p><h4 data-wp-bind--aria-hidden="state.isSuccessMessageAriaHidden" id="contact-form-success-header-02dcdcac9202543cc7921d28657fe11ca756660f">Grazie, abbiamo ricevuto il tuo messaggio.</h4>
+<div class="contact-form-submission contact-form-ajax-submission" data-wp-bind--aria-hidden="state.isSuccessMessageAriaHidden" data-wp-class--submission-success="context.submissionSuccess" id="contact-form-success-7421071e343adb018cda7dada00ad4143c271976" tabindex="-1" aria-labelledby="contact-form-success-header-7421071e343adb018cda7dada00ad4143c271976"><p class="go-back-message"><a class="link" role="button" tabindex="0" data-wp-on--click="actions.goBack" href="./">← Precedente</a></p><h4 data-wp-bind--aria-hidden="state.isSuccessMessageAriaHidden" id="contact-form-success-header-7421071e343adb018cda7dada00ad4143c271976">Grazie, abbiamo ricevuto il tuo messaggio.</h4>
 
 <template data-wp-each--submission="context.formattedSubmissionData">
 					<div class="jetpack_forms_contact-form-success-summary">
@@ -1524,7 +1542,7 @@ html {
 						</div>
 					</div>
 				</template></div><form action='../contatti/'
-				id='jp-form-02dcdcac9202543cc7921d28657fe11ca756660f'
+				id='jp-form-7421071e343adb018cda7dada00ad4143c271976'
 				method='post'
 				class='contact-form commentsblock jetpack-contact-form__form has-no-jetpack-form-layout' aria-label="Contatti"
 				data-wp-on--submit="actions.onFormSubmit"
@@ -1534,11 +1552,11 @@ html {
 				data-wp-class--is-last-step="state.isLastStep"
 				data-wp-class--is-ajax-form="context.useAjax"
 				novalidate >
-<input type='hidden' name='jetpack_contact_form_jwt' value='eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbmNyeXB0ZWRfYXR0cmlidXRlcyI6IjFQcVovWTJIaE9weFdFcytyaGlieElxdy9CMG02YUt3eHN3RVpha3ZvQmdPVFMvTFFrVUVzd1BIblhoTytCTTd5S25scTNiUkV3QVl0eU9VYmo2ZzlUN001NnJFOEMzK05JUjQwVHRiMnNFSnVLVFB5dkNJYkVpM2UxeVpVME9Rd3E1a3JDNXFJYWJjSlFWMzl0eklwWnNUN0JVc2FLeGFqVFlESlJGQmlXWjFMM1V0bmkzWWllTVVvVnFtTzMyVzBTaUY4WUhKcGN3amk1TzRsR3FhUEMxSjgzcXpIWENLRFNVY254T3h4RjVUaUdNdURoUXJDTFJTNGxRUTZWNVJub285dFhMUlRGZTcrQ2twWGp0eUhZb2d6L1VGdlBjcHNhRHk0RS9JQWhUZUJ4SitqOFN5UUpkMWJrU0dHbExsOHJQTlBNeDBYT0NrZmRyYWN0RkxGYnZHRWtnNDcxWmJtSk4wNWFpamJ6dnBZY0JtWkxaMkUrajRBQ1YvRHZzalU0enRRRUhJVUpKcjhRTXRnQjhOanQvTDBlV2J5SXJGbVdjRUJGcGZ5bHZvQjVqVjVDWnVqcUpNRzhvbWVQR3p4UERQMjUwNFJ1S3FGRkV3YkdocHNSOUdoU2JsM3gyUzJmdFc3bHZVcDNveUJ0SlQxb2IyTDl1WEJqYU9wYkRLQ0o4UE5RalcrQ2JpbmV5QnV6cmZlZjhWQXdCTkZEWjhOSE1aSW5uc3lmdklHUVUvSlpRWWZZVnNxQnArc0ZsQ2FHK0h6bml1Z3RtWHJVT2hGeWVqNEYxSHBKWXdKaFhrTm9YYVBIUTZuayt4NUMrd0g3d3VDdllxV21kV3c1OGU2MHhOSE5RVlhwRGZjamR2MG9STkFYRk9TRGJNbHVBY2tTTDFzVmpSbW1RWTVRdDVyZnJ2TGExS1ZXZDhacWJHcGM5Qm1nUW5HOGw3TXhheHhpbFpOYUg2ODJiNGZIeVNLbzVwOS9QY0JsTUpDRjNTaEwwbWNRREtDcWllQU5LdTEzY3djb2RNZ0QwK1gzTkZQS2xweDZvQ3d3cUtGckdFbktLU1F0ZzFnMVVsUkQzZ3oyMWVFWEVXTTl4YUFhcXlKb3VQcEVDM292ak5xd0N0UDNLMTlUeTRwQUE1MXpLQ3lIRkI3a3lMRERncXB5SENiSThqcXRDVmVMaTFtNTBjYndiYStqZUdDSTdjU0pHK2xOckxseTQ2SE9XQkw2d3pUeXVMIiwiY29udGVudCI6IlxuPGRpdiBjbGFzcz1cIndwLWJsb2NrLWpldHBhY2stY29udGFjdC1mb3JtIHRhcmdldC1mb3JtXCI-W2NvbnRhY3QtZmllbGQgbGFiZWw9XCJOb21lIGUgY29nbm9tZVwiIHJlcXVpcmVkPVwiMVwiIHdpZHRoPVwiNTBcIiBwbGFjZWhvbGRlcj1cIk1hcmlvIFJvc3NpXCIgdHlwZT1cIm5hbWVcIi9dXG5cbltjb250YWN0LWZpZWxkIGxhYmVsPVwiQXppZW5kYVwiIHdpZHRoPVwiNTBcIiBwbGFjZWhvbGRlcj1cIk5vbWUgYXppZW5kYVwiIHR5cGU9XCJ0ZXh0XCIvXVxuXG5bY29udGFjdC1maWVsZCBsYWJlbD1cIkVtYWlsXCIgcmVxdWlyZWQ9XCIxXCIgd2lkdGg9XCI1MFwiIHBsYWNlaG9sZGVyPVwibm9tZUBhemllbmRhLml0XCIgdHlwZT1cImVtYWlsXCIvXVxuXG5bY29udGFjdC1maWVsZCBsYWJlbD1cIlRlbGVmb25vXCIgd2lkdGg9XCI1MFwiIHBsYWNlaG9sZGVyPVwiKzM5IFx1MjAyNlwiIHR5cGU9XCJ0ZWxlcGhvbmVcIi9dXG5cbltjb250YWN0LWZpZWxkIGxhYmVsPVwiTWVzc2FnZ2lvXCIgcmVxdWlyZWQ9XCIxXCIgcGxhY2Vob2xkZXI9XCJTY3JpdmkgcXVpIGxhIHR1YSByaWNoaWVzdGFcIiB0eXBlPVwidGV4dGFyZWFcIi9dXG5cbltjb250YWN0LWZpZWxkIGNvbnNlbnRUeXBlPVwiZXhwbGljaXRcIiBleHBsaWNpdENvbnNlbnRNZXNzYWdlPVwiJmx0O3NwYW4mZ3Q7SG8gbGV0dG8gbCYjMDM5OyZsdDthIGhyZWY9JnF1b3Q7L3ByaXZhY3ktcG9saWN5LyZxdW90OyB0YXJnZXQ9JnF1b3Q7X2JsYW5rJnF1b3Q7IHJlbD0mcXVvdDtub3JlZmVycmVyIG5vb3BlbmVyJnF1b3Q7Jmd0O2luZm9ybWF0aXZhIHByaXZhY3kmbHQ7L2EmZ3Q7IGUgYWNjb25zZW50byBhbCB0cmF0dGFtZW50byBkZWkgZGF0aSBwZXJzb25hbGkuICombHQ7L3NwYW4mZ3Q7XCIgdHlwZT1cImNvbnNlbnRcIiBpbXBsaWNpdENvbnNlbnRNZXNzYWdlPVwiSW52aWFuZG8gbGUgdHVlIGluZm9ybWF6aW9uaSYjMDQ0OyBjaSBhdXRvcml6emkgYSBpbnZpYXJ0aSBlLW1haWwuIFB1b2kgYW5udWxsYXJlIGwmIzAzOTtpc2NyaXppb25lIGluIHF1YWxzaWFzaSBtb21lbnRvLlwiIGxhYmVsPVwiQ29uc2VudGlcIi9dXG5cbjxkaXYgY2xhc3M9XCJ3cC1ibG9jay1qZXRwYWNrLWJ1dHRvbiB3cC1ibG9jay1idXR0b25cIiBzdHlsZT1cIlwiPjxidXR0b24gY2xhc3M9XCJ3cC1ibG9jay1idXR0b25fX2xpbmtcIiBzdHlsZT1cIlwiIGRhdGEtaWQtYXR0cj1cInBsYWNlaG9sZGVyXCIgdHlwZT1cInN1Ym1pdFwiIGRhdGEtd3AtY2xhc3MtLWlzLXN1Ym1pdHRpbmc9XCJzdGF0ZS5pc1N1Ym1pdHRpbmdcIiBkYXRhLXdwLWJpbmQtLWFyaWEtZGlzYWJsZWQ9XCJzdGF0ZS5pc0FyaWFEaXNhYmxlZFwiPkludmlhIHJpY2hpZXN0YTxzcGFuIGNsYXNzPVwic3Bpbm5lclwiIGFyaWEtaGlkZGVuPVwidHJ1ZVwiPjxzdmcgd2lkdGg9XCIyNFwiIGhlaWdodD1cIjI0XCIgdmlld0JveD1cIjAgMCAyNCAyNFwiIHhtbG5zPVwiaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmdcIj48cGF0aCBkPVwiTTEyLDFBMTEsMTEsMCwxLDAsMjMsMTIsMTEsMTEsMCwwLDAsMTIsMVptMCwxOWE4LDgsMCwxLDEsOC04QTgsOCwwLDAsMSwxMiwyMFpcIiBvcGFjaXR5PVwiLjI1XCIvPjxwYXRoIGQ9XCJNMTAuMTQsMS4xNmExMSwxMSwwLDAsMC05LDguOTJBMS41OSwxLjU5LDAsMCwwLDIuNDYsMTIsMS41MiwxLjUyLDAsMCwwLDQuMTEsMTAuN2E4LDgsMCwwLDEsNi42Ni02LjYxQTEuNDIsMS40MiwwLDAsMCwxMiwyLjY5aDBBMS41NywxLjU3LDAsMCwwLDEwLjE0LDEuMTZaXCI-PGFuaW1hdGVUcmFuc2Zvcm0gYXR0cmlidXRlTmFtZT1cInRyYW5zZm9ybVwiIHR5cGU9XCJyb3RhdGVcIiBkdXI9XCIwLjc1c1wiIHZhbHVlcz1cIjAgMTIgMTI7MzYwIDEyIDEyXCIgcmVwZWF0Q291bnQ9XCJpbmRlZmluaXRlXCIvPjwvcGF0aD48L3N2Zz48c3BhbiBjbGFzcz1cImlzLXZpc3VhbGx5LWhpZGRlblwiPkludmlvIGRlbCBtb2R1bG88L3NwYW4-PC9zcGFuPjwvYnV0dG9uPjwvZGl2PjwvZGl2PlxuIiwiaGFzaCI6IjAyZGNkY2FjOTIwMjU0M2NjNzkyMWQyODY1N2ZlMTFjYTc1NjY2MGYiLCJzb3VyY2UiOnsiZW50cnlfdGl0bGUiOiJDb250YXR0aSIsImVudHJ5X3BhZ2UiOjEsInNvdXJjZV9pZCI6NTAsInNvdXJjZV90eXBlIjoic2luZ2xlIiwicmVxdWVzdF91cmwiOiJodHRwOi8vdGFyZ2V0LmxvY2FsL2NvbnRhdHRpIn0sInZlcnNpb24iOjIsImNpcGhlciI6ImFlcy0yNTYtZ2NtIn0.CPdiRxIsOZAMIFPj20IS3PzQjCRHzAMY9dQAiA9XoWY' />
+<input type='hidden' name='jetpack_contact_form_jwt' value='eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJlbmNyeXB0ZWRfYXR0cmlidXRlcyI6Imo1V0w2OXNJa0dXeDFkRFNOVFhGbDF4elloTkRuZy9IZ3ExQStHWjB2VDFma2t2eDlIaWhtTFl3RWVqcmFndm1ubnkrU0VPNzFrcWFFVjUzbklTemxuREdVYUR2NVdMU0xDdXpFamJZY1ZERGFZa0NsSXJqRzJKQmp4TGNTV1BwL1M0NVBEeFZ1ZjlLN0cvMjFKTnI0RlJrQkFRYW5WTmxGYTNwRytFZUZVNTRqeXlYTzVGT2VQd205bDNDekNtdCtDMlF6N1ZpdzRwVG5UbVU1cWgyaXdLZlNLRVNPSDZ1MU1IOWl4N0ZHc3piRGVQT1JqbkVlM2xCbTdWam0xZkV0QlNkTmE0K0xwZW4ySG9IRTAxK1pnNUIrRjJheDVZdkcrZndTeGl1ZnU0TlVFYmNWMmgvZHhORU5GUWJBN01HQW5PSmFUV0d2UDNyamVldXA1OXJWS1Vld3BXbVhldUo2aldicUQvdE0xbW9QR3ptRmNVaEJGZ0orUTNoMzFKRnVHc3VEM0ZGQ1hzTmFSU0l3WjFTenFIUjVNMU4vbWxibXN3YU5jVzdLL2NEa2tUOU00aUZaTUdUQ2g3QTVITDFVa0luMG1XU1dpczU3cGJRRmRrSmNJYngrY1R5T1pmTE14enZUemdFV1JuTjJIQ0ppQW5xcXFwVENPeDB4aHRRVmJmYnl3UFNnUUJEWTROcjEycHRJeEMzbW8zL1p6M0NKQnVCczFSUGVrN1FzcXhWcEo2eXNZdDRNcWR5cmJOSEdUMzZNSDBRZHJLTFB1SkZLT3JhSXJnazF0NEhTK2JyWi9iNk1FTmZ5WnJKQVZ1cjJDeCtKV1YwNldDbStQNFc1OUUrV1dENDYyTVZvN0kzaTZoV09EMVRMMFBZMkF3Q1QwSGZnVloveTNWZkNwZ1MwZ09HRStvdzV4ME9vczNoNXF2SVdFRStHbG9JLzl1dy9FaEd4MEgxVFRyWkpNdnNic05GYlBncENOOXpiUU1iTllRUmRMMWI0Y0Z6ZCtmNFg1QmdxYjVuSTBZMGtJS3lkaWFPNXV1T3ZRUENOYXc2Lzk2eVEwU1FJalZnWXNLRkZnT3FPNWFDQThyb1FMYmdZdnBOWnNlTVA0ZjBXUXZwaDRkSlhLZUZrUDhLQjJIQ0gxSGx4NTlNcDU4aDcydXpXT0RUTzA0MUlhUkp5WlRGZUhjV09LZ0swTk9zOFJKWlh3bmhBYjJ2bFoxZXNJVWUiLCJjb250ZW50IjoiXG48ZGl2IGNsYXNzPVwid3AtYmxvY2stamV0cGFjay1jb250YWN0LWZvcm0gdGFyZ2V0LWZvcm1cIj5bY29udGFjdC1maWVsZCBsYWJlbD1cIk5vbWUgZSBjb2dub21lXCIgcmVxdWlyZWQ9XCIxXCIgd2lkdGg9XCI1MFwiIHBsYWNlaG9sZGVyPVwiTWFyaW8gUm9zc2lcIiB0eXBlPVwibmFtZVwiL11cblxuW2NvbnRhY3QtZmllbGQgbGFiZWw9XCJBemllbmRhXCIgd2lkdGg9XCI1MFwiIHBsYWNlaG9sZGVyPVwiTm9tZSBhemllbmRhXCIgdHlwZT1cInRleHRcIi9dXG5cbltjb250YWN0LWZpZWxkIGxhYmVsPVwiRW1haWxcIiByZXF1aXJlZD1cIjFcIiB3aWR0aD1cIjUwXCIgcGxhY2Vob2xkZXI9XCJub21lQGF6aWVuZGEuaXRcIiB0eXBlPVwiZW1haWxcIi9dXG5cbltjb250YWN0LWZpZWxkIGxhYmVsPVwiVGVsZWZvbm9cIiB3aWR0aD1cIjUwXCIgcGxhY2Vob2xkZXI9XCIrMzkgXHUyMDI2XCIgdHlwZT1cInRlbGVwaG9uZVwiL11cblxuW2NvbnRhY3QtZmllbGQgbGFiZWw9XCJNZXNzYWdnaW9cIiByZXF1aXJlZD1cIjFcIiBwbGFjZWhvbGRlcj1cIlNjcml2aSBxdWkgbGEgdHVhIHJpY2hpZXN0YVwiIHR5cGU9XCJ0ZXh0YXJlYVwiL11cblxuW2NvbnRhY3QtZmllbGQgY29uc2VudFR5cGU9XCJleHBsaWNpdFwiIGV4cGxpY2l0Q29uc2VudE1lc3NhZ2U9XCImbHQ7c3BhbiZndDtIbyBsZXR0byBsJiMwMzk7Jmx0O2EgaHJlZj0mcXVvdDsvcHJpdmFjeS1wb2xpY3kvJnF1b3Q7IHRhcmdldD0mcXVvdDtfYmxhbmsmcXVvdDsgcmVsPSZxdW90O25vcmVmZXJyZXIgbm9vcGVuZXImcXVvdDsmZ3Q7aW5mb3JtYXRpdmEgcHJpdmFjeSZsdDsvYSZndDsgZSBhY2NvbnNlbnRvIGFsIHRyYXR0YW1lbnRvIGRlaSBkYXRpIHBlcnNvbmFsaS4gKiZsdDsvc3BhbiZndDtcIiB0eXBlPVwiY29uc2VudFwiIGltcGxpY2l0Q29uc2VudE1lc3NhZ2U9XCJJbnZpYW5kbyBsZSB0dWUgaW5mb3JtYXppb25pJiMwNDQ7IGNpIGF1dG9yaXp6aSBhIGludmlhcnRpIGUtbWFpbC4gUHVvaSBhbm51bGxhcmUgbCYjMDM5O2lzY3JpemlvbmUgaW4gcXVhbHNpYXNpIG1vbWVudG8uXCIgbGFiZWw9XCJDb25zZW50aVwiL11cblxuPGRpdiBjbGFzcz1cIndwLWJsb2NrLWpldHBhY2stYnV0dG9uIHdwLWJsb2NrLWJ1dHRvblwiIHN0eWxlPVwiXCI-PGJ1dHRvbiBjbGFzcz1cIndwLWJsb2NrLWJ1dHRvbl9fbGlua1wiIHN0eWxlPVwiXCIgZGF0YS1pZC1hdHRyPVwicGxhY2Vob2xkZXJcIiB0eXBlPVwic3VibWl0XCIgZGF0YS13cC1jbGFzcy0taXMtc3VibWl0dGluZz1cInN0YXRlLmlzU3VibWl0dGluZ1wiIGRhdGEtd3AtYmluZC0tYXJpYS1kaXNhYmxlZD1cInN0YXRlLmlzQXJpYURpc2FibGVkXCI-SW52aWEgcmljaGllc3RhPHNwYW4gY2xhc3M9XCJzcGlubmVyXCIgYXJpYS1oaWRkZW49XCJ0cnVlXCI-PHN2ZyB3aWR0aD1cIjI0XCIgaGVpZ2h0PVwiMjRcIiB2aWV3Qm94PVwiMCAwIDI0IDI0XCIgeG1sbnM9XCJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Z1wiPjxwYXRoIGQ9XCJNMTIsMUExMSwxMSwwLDEsMCwyMywxMiwxMSwxMSwwLDAsMCwxMiwxWm0wLDE5YTgsOCwwLDEsMSw4LThBOCw4LDAsMCwxLDEyLDIwWlwiIG9wYWNpdHk9XCIuMjVcIi8-PHBhdGggZD1cIk0xMC4xNCwxLjE2YTExLDExLDAsMCwwLTksOC45MkExLjU5LDEuNTksMCwwLDAsMi40NiwxMiwxLjUyLDEuNTIsMCwwLDAsNC4xMSwxMC43YTgsOCwwLDAsMSw2LjY2LTYuNjFBMS40MiwxLjQyLDAsMCwwLDEyLDIuNjloMEExLjU3LDEuNTcsMCwwLDAsMTAuMTQsMS4xNlpcIj48YW5pbWF0ZVRyYW5zZm9ybSBhdHRyaWJ1dGVOYW1lPVwidHJhbnNmb3JtXCIgdHlwZT1cInJvdGF0ZVwiIGR1cj1cIjAuNzVzXCIgdmFsdWVzPVwiMCAxMiAxMjszNjAgMTIgMTJcIiByZXBlYXRDb3VudD1cImluZGVmaW5pdGVcIi8-PC9wYXRoPjwvc3ZnPjxzcGFuIGNsYXNzPVwiaXMtdmlzdWFsbHktaGlkZGVuXCI-SW52aW8gZGVsIG1vZHVsbzwvc3Bhbj48L3NwYW4-PC9idXR0b24-PC9kaXY-PC9kaXY-XG4iLCJoYXNoIjoiNzQyMTA3MWUzNDNhZGIwMThjZGE3ZGFkYTAwYWQ0MTQzYzI3MTk3NiIsInNvdXJjZSI6eyJlbnRyeV90aXRsZSI6IkNvbnRhdHRpIiwiZW50cnlfcGFnZSI6MSwic291cmNlX2lkIjo1MCwic291cmNlX3R5cGUiOiJzaW5nbGUiLCJyZXF1ZXN0X3VybCI6Imh0dHA6Ly90YXJnZXQubG9jYWwvY29udGF0dGkifSwidmVyc2lvbiI6MiwiY2lwaGVyIjoiYWVzLTI1Ni1nY20ifQ.vojzI_7Wce55beqfz_MTg5cpjxfqRIbroHdktEejcGc' />
 <input type='hidden' name='jetpack_form_fill_duration' value='' />
 
 <div class="wp-block-jetpack-contact-form target-form is-layout-flex wp-container-jetpack-contact-form-is-layout-f46b86cf wp-block-jetpack-contact-form-is-layout-flex">
-<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-nomeecognome","fieldType":"name","fieldLabel":"Nome e cognome","fieldValue":"","fieldPlaceholder":"Mario Rossi","fieldIsRequired":"1","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"02dcdcac9202543cc7921d28657fe11ca756660f"}'  class='grunion-field-name-wrap grunion-field-width-50-wrap grunion-field-wrap'  data-jp-field-id='g50-nomeecognome' data-jp-visibility-root='g50-nomeecognome' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
+<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-nomeecognome","fieldType":"name","fieldLabel":"Nome e cognome","fieldValue":"","fieldPlaceholder":"Mario Rossi","fieldIsRequired":"1","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"7421071e343adb018cda7dada00ad4143c271976"}'  class='grunion-field-name-wrap grunion-field-width-50-wrap grunion-field-wrap'  data-jp-field-id='g50-nomeecognome' data-jp-visibility-root='g50-nomeecognome' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
 <label
 				for='g50-nomeecognome' class="grunion-field-label name" >Nome e cognome<span class="grunion-label-required" aria-hidden="true">(obbligatorio)</span></label>
 <input
@@ -1571,7 +1589,7 @@ html {
 
 
 
-<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-azienda","fieldType":"text","fieldLabel":"Azienda","fieldValue":"","fieldPlaceholder":"Nome azienda","fieldIsRequired":"","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"02dcdcac9202543cc7921d28657fe11ca756660f"}'  class='grunion-field-text-wrap grunion-field-width-50-wrap grunion-field-wrap'  data-jp-field-id='g50-azienda' data-jp-visibility-root='g50-azienda' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
+<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-azienda","fieldType":"text","fieldLabel":"Azienda","fieldValue":"","fieldPlaceholder":"Nome azienda","fieldIsRequired":"","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"7421071e343adb018cda7dada00ad4143c271976"}'  class='grunion-field-text-wrap grunion-field-width-50-wrap grunion-field-wrap'  data-jp-field-id='g50-azienda' data-jp-visibility-root='g50-azienda' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
 <label
 				for='g50-azienda' class="grunion-field-label text" >Azienda</label>
 <input
@@ -1604,7 +1622,7 @@ html {
 
 
 
-<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-email","fieldType":"email","fieldLabel":"Email","fieldValue":"","fieldPlaceholder":"nome@azienda.it","fieldIsRequired":"1","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"02dcdcac9202543cc7921d28657fe11ca756660f"}'  class='grunion-field-email-wrap grunion-field-width-50-wrap grunion-field-wrap'  data-jp-field-id='g50-email' data-jp-visibility-root='g50-email' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
+<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-email","fieldType":"email","fieldLabel":"Email","fieldValue":"","fieldPlaceholder":"nome@azienda.it","fieldIsRequired":"1","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"7421071e343adb018cda7dada00ad4143c271976"}'  class='grunion-field-email-wrap grunion-field-width-50-wrap grunion-field-wrap'  data-jp-field-id='g50-email' data-jp-visibility-root='g50-email' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
 <label
 				for='g50-email' class="grunion-field-label email" >Email<span class="grunion-label-required" aria-hidden="true">(obbligatorio)</span></label>
 <input
@@ -1637,7 +1655,7 @@ html {
 
 
 
-<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-telefono","fieldType":"telephone","fieldLabel":"Telefono","fieldValue":"","fieldPlaceholder":"+39 \u2026","fieldIsRequired":"","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"02dcdcac9202543cc7921d28657fe11ca756660f"}'  class='grunion-field-telephone-wrap grunion-field-width-50-wrap grunion-field-wrap'  data-jp-field-id='g50-telefono' data-jp-visibility-root='g50-telefono' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
+<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-telefono","fieldType":"telephone","fieldLabel":"Telefono","fieldValue":"","fieldPlaceholder":"+39 \u2026","fieldIsRequired":"","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"7421071e343adb018cda7dada00ad4143c271976"}'  class='grunion-field-telephone-wrap grunion-field-width-50-wrap grunion-field-wrap'  data-jp-field-id='g50-telefono' data-jp-visibility-root='g50-telefono' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
 <label
 				for='g50-telefono' class="grunion-field-label telephone" >Telefono</label>
 <input
@@ -1670,7 +1688,7 @@ html {
 
 
 
-<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-messaggio","fieldType":"textarea","fieldLabel":"Messaggio","fieldValue":"","fieldPlaceholder":"Scrivi qui la tua richiesta","fieldIsRequired":"1","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"02dcdcac9202543cc7921d28657fe11ca756660f"}'  class='grunion-field-textarea-wrap grunion-field-wrap'  data-jp-field-id='g50-messaggio' data-jp-visibility-root='g50-messaggio' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
+<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-messaggio","fieldType":"textarea","fieldLabel":"Messaggio","fieldValue":"","fieldPlaceholder":"Scrivi qui la tua richiesta","fieldIsRequired":"1","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"7421071e343adb018cda7dada00ad4143c271976"}'  class='grunion-field-textarea-wrap grunion-field-wrap'  data-jp-field-id='g50-messaggio' data-jp-visibility-root='g50-messaggio' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
 <label
 				for='contact-form-comment-g50-messaggio' class="grunion-field-label textarea" >Messaggio<span class="grunion-label-required" aria-hidden="true">(obbligatorio)</span></label>
 <textarea
@@ -1700,7 +1718,7 @@ html {
 
 
 
-<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-consenti","fieldType":"consent","fieldLabel":"Consenti","fieldValue":"","fieldPlaceholder":"","fieldIsRequired":"","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"02dcdcac9202543cc7921d28657fe11ca756660f"}'  class='grunion-field-consent-wrap grunion-field-wrap'  data-jp-field-id='g50-consenti' data-jp-visibility-root='g50-consenti' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
+<div style=""  data-wp-interactive="jetpack/form" data-wp-context='{"fieldId":"g50-consenti","fieldType":"consent","fieldLabel":"Consenti","fieldValue":"","fieldPlaceholder":"","fieldIsRequired":"","fieldErrorMessage":"","fieldExtra":&#x5b;&#x5d;,"formHash":"7421071e343adb018cda7dada00ad4143c271976"}'  class='grunion-field-consent-wrap grunion-field-wrap'  data-jp-field-id='g50-consenti' data-jp-visibility-root='g50-consenti' data-wp-class--jetpack-field--conditionally-hidden="state.isFieldHidden" data-wp-watch--conditional-focus="callbacks.manageConditionalFocus" data-wp-init='callbacks.initializeField' data-wp-on--jetpack-form-reset='callbacks.initializeField' >
 <label class='grunion-field-label consent consent-explicit' style=''>		<input type='checkbox' data-wp-on--change='actions.onFieldChange' name='g50-consenti' value='Sì' class='consent  grunion-field' /> 
 		<span>Ho letto l&#8217;<a href="../privacy-policy/" rel="noreferrer noopener" target="_blank">informativa privacy</a> e acconsento al trattamento dei dati personali. *</span></label>
 <div class='clear-form'></div>
@@ -1724,7 +1742,7 @@ html {
 				</ul></div><div class="contact-form__error" data-wp-class--show-errors="state.showSubmissionError" data-wp-text="context.submissionError" tabindex="-1" data-wp-watch="callbacks.focusOnSubmissionError"></div> <div class="wp-block-jetpack-button wp-block-button" style=""><button data-wp-bind--disabled="state.isAriaDisabled" class="wp-block-button__link" style="" data-id-attr="placeholder" type="submit" data-wp-class--is-submitting="state.isSubmitting" data-wp-bind--aria-disabled="state.isAriaDisabled">Invia richiesta<span class="spinner" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12,1A11,11,0,1,0,23,12,11,11,0,0,0,12,1Zm0,19a8,8,0,1,1,8-8A8,8,0,0,1,12,20Z" opacity=".25"/><path d="M10.14,1.16a11,11,0,0,0-9,8.92A1.59,1.59,0,0,0,2.46,12,1.52,1.52,0,0,0,4.11,10.7a8,8,0,0,1,6.66-6.61A1.42,1.42,0,0,0,12,2.69h0A1.57,1.57,0,0,0,10.14,1.16Z"><animateTransform attributeName="transform" type="rotate" dur="0.75s" values="0 12 12;360 12 12" repeatCount="indefinite"/></path></svg><span class="is-visually-hidden">Invio del modulo</span></span></button></div></div>
 		<input type='hidden' name='contact-form-id' value='50' />
 		<input type='hidden' name='action' value='grunion-contact-form' />
-		<input type='hidden' name='contact-form-hash' value='02dcdcac9202543cc7921d28657fe11ca756660f' />
+		<input type='hidden' name='contact-form-hash' value='7421071e343adb018cda7dada00ad4143c271976' />
 </form>
 </div></div>
 
@@ -2016,7 +2034,7 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 </script>
 <script data-wp-strategy="defer" defer id="jp-forms-blocks-js" src="../wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/dist/blocks/view.js"></script>
 <script id="cmplz-cookiebanner-js-extra">
-var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"15","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"../wp-json/complianz/v1/","locale":"lang=it&locale=it_IT","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"8","cookie_path":"/","categories":{"statistics":"statistiche","marketing":"marketing"},"tcf_active":"","placeholdertext":"Fai clic per accettare i cookie {category} e abilitare questo contenuto","css_file":"../wp-content/uploads/complianz/css/banner-1-optin.css?v=15","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"../cookie-policy-ue/"},"privacy-statement":{"title":"Privacy Policy","url":"../privacy-policy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Fai clic per accettare i cookie {category} e abilitare questo contenuto","iapi_nav":"fallback","is_cookiepolicy_page":""};
+var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"16","version":"7.5.9","store_consent":"","do_not_track_enabled":"","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"../wp-json/complianz/v1/","locale":"lang=it&locale=it_IT","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"8","cookie_path":"/","categories":{"statistics":"statistiche","marketing":"marketing"},"tcf_active":"","placeholdertext":"Fai clic per accettare i cookie {category} e abilitare questo contenuto","css_file":"../wp-content/uploads/complianz/css/banner-1-optin.css?v=16","page_links":{"eu":{"cookie-statement":{"title":"Cookie Policy ","url":"../cookie-policy-ue/"},"privacy-statement":{"title":"Privacy Policy","url":"../privacy-policy/"}}},"tm_categories":"","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Fai clic per accettare i cookie {category} e abilitare questo contenuto","iapi_nav":"fallback","is_cookiepolicy_page":""};
 //# sourceURL=cmplz-cookiebanner-js-extra
 </script>
 <script defer id="cmplz-cookiebanner-js" src="../wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js"></script>
